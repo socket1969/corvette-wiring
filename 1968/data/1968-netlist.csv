@@ -1,0 +1,291 @@
+Wire ID,Color as printed,Stripe/tracer,From (component + terminal),To (component + terminal),Via (bundle / splice / connector),Page(s),Cross-page?,Confidence,Notes
+A001,BROWN,,L. MARKER LT. - terminal 1,"S2 BROWN splice (366,885)",,1,No,Certain,"lamp end (183,423)"
+A002,BLACK,,L. MARKER LT. - terminal 2,"S1 ""ALL BLACK"" star splice (287,1512)",,1,No,Certain,"lamp end (183,456)"
+A003,BLACK,,"G1 ground symbol (upper left, y488/521)","G2 ground symbol (105,1048)",,1,No,Certain,runs down x=297
+A004,BLACK,,"G2 ground symbol (105,1048)","S1 ""ALL BLACK"" star splice",,1,No,Inferred,second lead drawn into G2; BLACK label arrow points at both leads
+A005,BROWN,,L. TAIL LIGHT / STOPLIGHTS & DIRECTION SIGNALS lamp A (upper) - tail terminal,S2 BROWN splice,,1,No,Certain,"lamp end (183,620)"
+A006,YELLOW,,L. lamp A (upper) - stop/direction terminal,"S3 YELLOW splice (430,686)",,1,No,Certain,"lamp end (183,686)"
+A007,YELLOW,,L. lamp B (lower) - stop/direction terminal,S3 YELLOW splice,,1,No,Certain,"lamp end (183,818)"
+A008,BROWN,,L. TAIL LIGHT lamp B (lower) - tail terminal,S2 BROWN splice,,1,No,Certain,"lamp end (183,885)"
+A009,YELLOW,,S3 YELLOW splice,"RB-L rear body connector, left half, cavity B4 (851,620)",,1,No,Certain,
+A010,BROWN,,S2 BROWN splice,"RB-L cavity A3 (835,590)",,1,No,Certain,
+A011,LT. GREEN,,L. BACKUP LIGHT 2-pin connector - pin 1,"S4 LT. GREEN splice (497,1115)",,1,No,Certain,"pin (183,1115)"
+A012,LT. GREEN,,S4 LT. GREEN splice,"RB-L cavity B1 (858,533)",,1,No,Certain,
+A013,LT. GREEN,,S4 LT. GREEN splice,R. BACKUP LIGHT 2-pin connector - pin 2,,1,No,Certain,"pin (183,2530)"
+A014,BLACK,,L. BACKUP LIGHT 2-pin connector - pin 2,"S1 ""ALL BLACK"" star splice",,1,No,Inferred,"pin (183,1144); color from ALL BLACK note at star"
+A015,TAN,,GAS GAUGE (TANK UNIT) - terminal 1,"RB-L cavity A4 (837,621)",,1,No,Certain,"unit end (183,1278)"
+A016,BLACK,,GAS GAUGE (TANK UNIT) - terminal 2,"S1 ""ALL BLACK"" star splice",,1,No,Inferred,"unit end (183,1311)"
+A017,BLACK,,"S1 ""ALL BLACK"" star splice","G3 ground symbol (130,1512)",,1,No,Certain,label reads ALL BLACK
+A018,BROWN,,LICENSE LIGHT,S2 BROWN splice,,1,No,Certain,"lamp end (183,1642)"
+A019,BLACK,,"S1 ""ALL BLACK"" star splice","S5 BLACK splice dot (596,1511)",,1,No,Inferred,
+A020,BLACK,,L. DOOR AJAR WRNG. SW. - terminal 2,S5 BLACK splice dot,,1,No,Certain,"switch end (597,413)"
+A021,BLACK,,S5 BLACK splice dot,R. DOOR AJAR WRNG. SW. - terminal 2,,1,No,Certain,"switch end (597,3080)"
+A022,LT. BLUE,,L. DOOR AJAR WRNG. SW. - terminal 1,"S6 LT. BLUE splice (631,523)",,1,No,Inferred,"unlabeled stub, continuation of the labeled LT. BLUE line"
+A023,LT. BLUE,,S6 LT. BLUE splice,"RB-L cavity A1 (833,523)",,1,No,Certain,
+A024,LT. BLUE,,S6 LT. BLUE splice,R. DOOR AJAR WRNG. SW. - terminal 1,,1,No,Certain,"switch end (631,3129)"
+A025,WHITE,,REAR COMPT. LT. & SW. (CONVT. ONLY) - terminal 1,"RC rear-compartment 2-pin connector - pin 1 (574,1809)",,1,No,Certain,nothing is drawn on the other side of this connector
+A026,ORANGE,,REAR COMPT. LT. & SW. (CONVT. ONLY) - terminal 2,"RC connector - pin 2 (578,1842)",,1,No,Certain,nothing is drawn on the other side of this connector
+A027,ORANGE,,"GLOVE COMPT. LT. & SW. - terminal 1 (529,1701)","DM dome connector, upper half - pin L (669,1812)",,1,No,Inferred,ORANGE label arrow points at this lead
+A028,ORANGE,,"DM dome connector, upper half - pin L","RB-L cavity A5 (838,654)",,1,No,Certain,
+A029,WHITE,,"GLOVE COMPT. LT. & SW. - terminal 2 (564,1701)","DM dome connector, upper half - pin R (696,1812)",,1,No,Inferred,WHITE label arrow points at this lead
+A030,WHITE,,"DM dome connector, upper half - pin R","RB-L cavity A6 (839,688)",,1,No,Certain,
+A031,ORANGE,,"L. DOME LT. (EXC. CONVT.) - terminal 1 (726,841)","DM dome connector, lower half - pin L (668,1878)",,1,No,Certain,
+A032,ORANGE,,"DM dome connector, lower half - pin L","R. DOME LT. (EXC. CONVT.) - terminal 1 (665,2950)",,1,No,Certain,
+A033,WHITE,,"L. DOME LT. (EXC. CONVT.) - terminal 2 (761,841)","DM dome connector, lower half - pin R (696,1876)",,1,No,Certain,
+A034,WHITE,,"DM dome connector, lower half - pin R","R. DOME LT. (EXC. CONVT.) - terminal 2 (698,2950)",,1,No,Certain,
+A035,BLACK,,"G4 ground symbol (117,2332) - upper lead","S1 ""ALL BLACK"" star splice",,1,No,Inferred,"lead end (183,2300)"
+A036,BLACK,,"G4 ground symbol (117,2332) - lower lead","G5 ground symbol (115,2990)",,1,No,Certain,"lead ends (183,2330) and (183,2989)"
+A037,BLACK,,R. BACKUP LIGHT 2-pin connector - pin 1,"S1 ""ALL BLACK"" star splice",,1,No,Inferred,"pin (183,2495)"
+A038,BROWN,,R. TAIL LIGHT lamp C (upper) - tail terminal,S2 BROWN splice,"splice dot (400,2628)",1,No,Certain,"lamp end (183,2628)"
+A039,DK. GREEN,,R. lamp C (upper) - stop/direction terminal,"S7 DK. GREEN splice (467,2694)",,1,No,Certain,"lamp end (183,2694)"
+A040,DK. GREEN,,R. lamp D (lower) - stop/direction terminal,S7 DK. GREEN splice,,1,No,Certain,"lamp end (183,2824)"
+A041,DK. GREEN,,S7 DK. GREEN splice,"RB-L cavity B3 (850,589)",,1,No,Certain,
+A042,BROWN,,R. TAIL LIGHT lamp D (lower) - tail terminal,S2 BROWN splice,,1,No,Certain,"lamp end (183,2890)"
+A043,BLACK,,R. MARKER LT. - terminal 1,"S1 ""ALL BLACK"" star splice",,1,No,Inferred,"lamp end (183,3051)"
+A044,BROWN,,R. MARKER LT. - terminal 2,S2 BROWN splice,,1,No,Certain,"lamp end (183,3087)"
+A045,LT. GREEN,,"RB-R rear body connector, right half, cavity A1 (1052,531)",Page join J23 (page 1 right edge),,1,Yes (J23),Certain,edge label LT. GRN
+A046,LT. BLUE,,"RB-R cavity B1 (1081,523)","DOOR AJAR LIGHT - terminal 1 (1166,2219)",,1,No,Certain,
+A047,DK. GREEN,,"RB-R cavity A3 (1066,589)",DS direction signal & hazard sw. connector - wire position 2 (y1826),,1,No,Certain,
+A048,BROWN,,"RB-R cavity B3 (1081,590)","LIGHT SWITCH connector - pin 6 (1187,914)",,1,No,Certain,second BROWN on this pin
+A049,YELLOW,,"RB-R cavity A4 (1066,620)",DS connector - wire position 3 (y1851),,1,No,Certain,
+A050,TAN,,"RB-R cavity B4 (1084,621)","GAS GAUGE (console) - terminal 1 (1166,2403)",,1,No,Certain,
+A051,ORANGE,,"RB-R cavity B5 (1082,654)",Page join J28 (page 1 right edge),,1,Yes (J28),Certain,
+A052,WHITE,,"RB-R cavity B6 (1083,688)","S8 WHITE splice (1418,742)",,1,No,Certain,
+A053,WHITE,,"L. COURT. LIGHT - terminal 2 (1161,742)",S8 WHITE splice,,1,No,Certain,
+A054,WHITE,,"LIGHT SWITCH connector - pin 1 (1103,823)",S8 WHITE splice,,1,No,Certain,wire at y768
+A055,WHITE,,S8 WHITE splice,"R. COURTESY LT. - terminal 2 (1166,3112)",,1,No,Certain,
+A056,WHITE,,S8 WHITE splice,"R. DOOR SW. (1722,3108)",,1,No,Certain,
+A057,WHITE,,"LIGHT SWITCH connector - pin 1 (1103,823)","L. DOOR SWITCH - terminal 1 (1750,416)",,1,No,Certain,"wire at y796, second WHITE on pin 1"
+A058,WHITE,,"IGNITION SWITCH - lower-right terminal (1206,2143)","L. DOOR SWITCH - terminal 2 (1783,446)",,1,No,Inferred,WHITE is printed beside this wire without a leader mark
+A059,ORANGE,,"L. COURT. LIGHT - terminal 1 (1161,716)","S9 ORANGE splice (1915,2721)",,1,No,Certain,
+A060,ORANGE,,"CLOCK (1166,2326)",S9 ORANGE splice,,1,No,Certain,
+A061,ORG.,,"CIGAR LIGHTER (1166,2721)",S9 ORANGE splice,,1,No,Certain,label printed ORG.
+A062,ORANGE,,S9 ORANGE splice,Page join J31 (page 1 right edge),,1,Yes (J31),Certain,
+A063,ORANGE,,S9 ORANGE splice,"R. COURTESY LT. - terminal 1 (1166,3086)",,1,No,Certain,
+A064,RED,,"LIGHT SWITCH connector - pin 2 (1128,842)",Page join J01 (page 1 right edge),,1,Yes (J01),Certain,
+A065,DK. GRN,,"LIGHT SWITCH connector - pin 3 (1128,877)",Page join J30 (page 1 right edge),,1,Yes (J30),Certain,
+A066,LT. BLUE,,"LIGHT SWITCH connector - pin 5 (1227,873)","BEAM SEL. SW. - feed terminal (1716,592)",,1,No,Certain,
+A067,BROWN,,"LIGHT SWITCH connector - pin 6 (1187,914)",Page join J02 (page 1 right edge),,1,Yes (J02),Certain,
+A068,ORANGE,,"LIGHT SWITCH connector - pin 7 (1230,933)",Page join J29 (page 1 right edge),,1,Yes (J29),Certain,
+A069,TAN,,"BEAM SEL. SW. - terminal 1 (1723,464)",Page join J05 (page 1 right edge),,1,Yes (J05),Certain,
+A070,LT. GRN,,"BEAM SEL. SW. - terminal 2 (1723,527)",Page join J03 (page 1 right edge),,1,Yes (J03),Certain,
+A071,LT. GRN.,,"BEAM SEL. SW. - terminal 3 (1723,557)","HIGH BEAM IND. lamp (1166,1247)",,1,No,Certain,
+A072,BLACK,,Page join J06 (page 1 right edge),Page join J37 (page 1 right edge),,1,"Yes (J06, J37)",Certain,enters and leaves at the right edge; touches nothing on page 1
+A073,GRAY,,"INSTR. LIGHT lamp (1166,983)","S10 ""ALL GRAY"" star splice (1300,1310)",,1,No,Certain,
+A074,GRAY,,"INSTR. LT. lamp (1166,1034)","S10 ""ALL GRAY"" star splice",,1,No,Certain,
+A075,GRAY,,"INSTRUMENT LIGHTS lamp (1166,1141)","S10 ""ALL GRAY"" star splice",,1,No,Certain,
+A076,GRAY,,"INSTRUMENT LIGHTS lamp (1166,1192)","S10 ""ALL GRAY"" star splice",,1,No,Certain,
+A077,GRAY,,"INSTRUMENT LIGHTS lamp (1166,1300)","S10 ""ALL GRAY"" star splice",,1,No,Certain,
+A078,GRAY,,"INSTRUMENT LIGHTS lamp (1166,1351)","S10 ""ALL GRAY"" star splice",,1,No,Inferred,no label on this lead
+A079,GRAY,,"INSTRUMENT LIGHTS lamp (1166,1455)","S10 ""ALL GRAY"" star splice",,1,No,Inferred,label sits between two leads
+A080,GRAY,,"INSTRUMENT LIGHTS lamp (1166,1510)","S10 ""ALL GRAY"" star splice",,1,No,Inferred,label sits between two leads
+A081,GRAY,,"IGNITION SW. LT. - terminal 1 (1166,1641)","S10 ""ALL GRAY"" star splice",,1,No,Certain,
+A082,GRAY,,"S10 ""ALL GRAY"" star splice",Page join J07 (page 1 right edge),,1,Yes (J07),Certain,
+A083,GRAY,,"S10 ""ALL GRAY"" star splice","S11 GRAY star splice (1296,2508)",,1,No,Inferred,long vertical run x=1357; no label on the run itself
+A084,GRAY,,"CONSOLE LIGHT lamp (1166,2272)",S11 GRAY star splice,,1,No,Certain,
+A085,GRAY,,"CONSOLE LIGHT lamp (1166,2351)",S11 GRAY star splice,,1,No,Certain,
+A086,GRAY,,"CONSOLE LIGHT lamp (1166,2457)",S11 GRAY star splice,,1,No,Certain,
+A087,GRAY,,"HEATER LT. - terminal 1 (1166,2509)",S11 GRAY star splice,,1,No,Certain,
+A088,GRAY,,"CIGAR LTR. LIGHT lamp (1166,2745)",S11 GRAY star splice,,1,No,Certain,
+A089,GRAY,,"CONSOLE LIGHTS lamp 1 (1166,2981)",S11 GRAY star splice,,1,No,Certain,
+A090,GRAY,,"CONSOLE LIGHTS lamp 2 (1189,3031)",S11 GRAY star splice,,1,No,Inferred,no label on this lead
+A091,BLACK,,"SPDMTR. GRD. (1166,1008)","S12 BLACK star splice (1423,2486)",,1,No,Certain,
+A092,BLACK,,"TACHOMETER GRD. (1166,1616)",S12 BLACK star splice,,1,No,Certain,
+A093,BLACK,,"IGNITION SW. LT. - terminal 2 (1166,1668)",S12 BLACK star splice,,1,No,Certain,
+A094,BLACK,,"TEMPERATURE GAUGE - pin 2 (1166,2824)",S12 BLACK star splice,,1,No,Certain,
+A095,BLACK,,"CONSOLE GROUND - lower lead (1166,2901)",S12 BLACK star splice,,1,No,Certain,
+A096,BLACK,,S12 BLACK star splice,"G6 ground symbol (1858,2506)",,1,No,Inferred,no label on this short lead
+A097,BLACK,,S12 BLACK star splice,Page join J21 (page 1 right edge),,1,Yes (J21),Inferred,no label at the edge on either page
+A098,BLACK,,S12 BLACK star splice,Page join J24 (page 1 right edge),,1,Yes (J24),Certain,
+A099,BLACK,,S12 BLACK star splice,Page join J38 (page 1 right edge),,1,Yes (J38),Inferred,no label at the page-1 edge; page 2 side reads BLK-WHT
+A100,LT. BLUE,,"L. DIRECT. IND. lamp (1166,1088)",DS connector - wire position 8 (y1984),,1,No,Certain,
+A101,DK. BL.,,"R. DIRECTION IND. lamp (1166,1406)",DS connector - wire position 6 (y1933),,1,No,Certain,"printed DK. BL. at lamp, DK. BLUE at connector"
+A102,TAN,,"PKG. BRAKE WRNG. LT. - terminal 1 (1166,1562)",Page join J08 (page 1 right edge),,1,Yes (J08),Certain,
+A103,PINK,,"PKG. BRAKE WRNG. LT. - terminal 2 (1166,1589)","S13 PINK splice (1489,2800)",,1,No,Inferred,exact tap point on the PINK run not resolved
+A104,PINK,,"DOOR AJAR LIGHT - terminal 2 (1166,2246)",S13 PINK splice,,1,No,Inferred,exact tap point on the PINK run not resolved
+A105,PINK,,"GAS GAUGE (console) - terminal 2 (1166,2429)",S13 PINK splice,,1,No,Inferred,exact tap point on the PINK run not resolved
+A106,PINK,,"TEMPERATURE GAUGE - pin 3 (1166,2849)",S13 PINK splice,,1,No,Certain,
+A107,PINK,,S13 PINK splice,Page join J34 (page 1 right edge),,1,Yes (J34),Certain,
+A108,DK. BLUE,,"WINDSHIELD WIPER SWITCH - pin 1 (1166,1694)",Page join J09 (page 1 right edge),,1,Yes (J09),Certain,
+A109,BLACK,,"WINDSHIELD WIPER SWITCH - pin 2 (1166,1722)",Page join J10 (page 1 right edge),,1,Yes (J10),Certain,
+A110,LT. BLUE,,"WINDSHIELD WIPER SWITCH - pin 3 (1166,1748)",Page join J11 (page 1 right edge),,1,Yes (J11),Certain,
+A111,LT. BLUE,,"WINDSHIELD WIPER SWITCH - pin 3, second wire (1166,1775)",Page join J12 (page 1 right edge),,1,Yes (J12),Certain,labeled only at the page edge
+A112,WHITE,,DS connector - wire position 1 (y1802),Page join J13 (page 1 right edge),,1,Yes (J13),Certain,edge label WHT
+A113,(none),,DS connector - wire position 4 (y1879),Page join J14 (page 1 right edge),,1,Yes (J14),Unclear,no color label on either page
+A114,BROWN,,DS connector - wire position 5 (y1907),Page join J27 (page 1 right edge),,1,Yes (J27),Certain,
+A115,DK. BLUE,,DS connector - wire position 7 (y1958),Page join J15 (page 1 right edge),,1,Yes (J15),Certain,
+A116,LT. BL,,DS connector - wire position 9 (y2011),Page join J16 (page 1 right edge),,1,Yes (J16),Certain,
+A117,BLACK,,DS connector - wire position 10 (y2037; HORN BUTTON arrow points at this end of the connector),Page join J17 (page 1 right edge),,1,Yes (J17),Certain,
+A118,PURPLE,,IGNITION SWITCH - top terminal,Page join J18 (page 1 right edge),,1,Yes (J18),Certain,
+A119,BROWN,,IGNITION SWITCH - blade tab 1,"S14 BROWN splice (1818,2089)",,1,No,Certain,
+A120,BROWN,,S14 BROWN splice,Page join J19 (page 1 right edge),,1,Yes (J19),Certain,
+A121,BROWN,,S14 BROWN splice,Page join J36 (page 1 right edge),,1,Yes (J36),Certain,
+A122,PINK,,IGNITION SWITCH - blade tab 2,Page join J20 (page 1 right edge),,1,Yes (J20),Certain,
+A123,PINK,,"IGNITION SWITCH - lower-left terminal (1206,2169)",Page join J04 (page 1 right edge),,1,Yes (J04),Certain,
+A124,RED,,"IGNITION SWITCH - left terminal (1166,2195)",Page join J22 (page 1 right edge),,1,Yes (J22),Certain,
+A125,PINK,,"HEATER SWITCH - pin 2 (left column, middle)",Page join J25 (page 1 right edge),,1,Yes (J25),Certain,
+A126,BROWN,,"HEATER SWITCH - pin 1 (left column, top)",Page join J32 (page 1 right edge),,1,Yes (J32),Certain,
+A127,LT. BL.,,"HEATER SWITCH - pin 4 (middle column, top)","TO HEATER RESISTOR connector - top pin (1523,2990)",,1,No,Certain,
+A128,ORG,,HEATER SWITCH - pin 6 (right),"TO HEATER RESISTOR connector - lower-right pin (1544,3020)",,1,No,Certain,
+A129,YELLOW,,"HEATER SWITCH - pin 3 (left column, bottom)","TO HEATER RESISTOR connector - lower-left pin (1499,3019)",,1,No,Certain,label is printed under the wire
+A130,BLACK,,"HEATER LT. - terminal 2 (1166,2537)","CONSOLE GROUND - upper lead (1166,2873)",,1,No,Certain,
+A131,DK. GRN,,"TEMPERATURE GAUGE - pin 1 (1166,2798)",Page join J33 (page 1 right edge),,1,Yes (J33),Certain,"printed GRN. at the gauge, DK. GRN at the edge"
+A132,BLK-WHT.,WHITE,"AMMETER - pin 1 (1166,2929)",Page join J35 (page 1 right edge),,1,Yes (J35),Certain,
+A133,BLACK,,"AMMETER - pin 2 (1166,2953)",Page join J26 (page 1 right edge),,1,Yes (J26),Certain,
+A134,TAN,,"PARKING BRAKE WRNG. SWITCH (1166,3061)",Page join J39 (page 1 right edge),,1,Yes (J39),Certain,
+A135,(none),,BATTERY - (+) post,Page join J40 (page 1 right edge),heavy cable along top of sheet,1,Yes (J40),Inferred,"heavy line, no color label"
+A136,LT. GREEN,,"RB-L cavity B1 (858,533)","RB-R cavity A1 (1052,531)","connector mating (mirror image, per owner)",1,No,Inferred,same color both halves
+A137,LT. BLUE,,"RB-L cavity A1 (833,523)","RB-R cavity B1 (1081,523)","connector mating (mirror image, per owner)",1,No,Inferred,same color both halves
+A138,DK. GREEN,,"RB-L cavity B3 (850,589)","RB-R cavity A3 (1066,589)","connector mating (mirror image, per owner)",1,No,Inferred,same color both halves
+A139,BROWN,,"RB-L cavity A3 (835,590)","RB-R cavity B3 (1081,590)","connector mating (mirror image, per owner)",1,No,Inferred,same color both halves
+A140,YELLOW,,"RB-L cavity B4 (851,620)","RB-R cavity A4 (1066,620)","connector mating (mirror image, per owner)",1,No,Inferred,same color both halves
+A141,TAN,,"RB-L cavity A4 (837,621)","RB-R cavity B4 (1084,621)","connector mating (mirror image, per owner)",1,No,Inferred,same color both halves
+A142,ORANGE,,"RB-L cavity A5 (838,654)","RB-R cavity B5 (1082,654)","connector mating (mirror image, per owner)",1,No,Inferred,same color both halves
+A143,WHITE,,"RB-L cavity A6 (839,688)","RB-R cavity B6 (1083,688)","connector mating (mirror image, per owner)",1,No,Inferred,same color both halves
+A144,ORANGE,,"DM dome connector, upper half - pin L","DM dome connector, lower half - pin L","connector mating (mirror image, per owner)",1,No,Inferred,halves drawn one above the other
+A145,WHITE,,"DM dome connector, upper half - pin R","DM dome connector, lower half - pin R","connector mating (mirror image, per owner)",1,No,Inferred,halves drawn one above the other
+B001,RED,,Page join J01 (page 2 left edge),"S20 RED splice (533,673)",,2,Yes (J01),Certain,
+B002,RED,,S20 RED splice,"BH-1 connector block (upper left) cavity (767,675)",,2,No,Certain,
+B003,RED,,S20 RED splice,Page join J22 (page 2 left edge),,2,Yes (J22),Certain,
+B004,RED,,S20 RED splice,"BH-3 connector block (lower left) cavity (771,889)",,2,No,Certain,
+B005,RED,,S20 RED splice,"FB fuse block terminal (692,2510)",,2,No,Certain,fuse block confirmed by owner; terminal named by position
+B006,BROWN,,Page join J02 (page 2 left edge),"BH-1 cavity (792,635)",,2,Yes (J02),Certain,
+B007,LT. GRN.,,Page join J03 (page 2 left edge),"BH-1 cavity (808,616)",,2,Yes (J03),Certain,
+B008,PINK,,Page join J04 (page 2 left edge),"BH-1 cavity (827,638)",,2,Yes (J04),Certain,
+B009,TAN,,Page join J05 (page 2 left edge),"BH-1 cavity (859,668)",,2,Yes (J05),Certain,
+B010,BLACK,,Page join J06 (page 2 left edge),"BH-3 cavity (767,968)",,2,Yes (J06),Certain,
+B011,GRAY,,Page join J07 (page 2 left edge),"FB fuse block terminal (753,2524)",,2,Yes (J07),Certain,fuse block confirmed by owner; terminal named by position
+B012,TAN,,Page join J08 (page 2 left edge),"BH-1 cavity (792,590)",,2,Yes (J08),Certain,
+B013,TAN,,"BH-1 cavity (792,590)",Page join J39 (page 2 left edge),,2,Yes (J39),Inferred,second TAN drawn into the same cavity by a short diagonal
+B014,DK. BLUE,,Page join J09 (page 2 left edge),"BH-3 cavity (768,943)",,2,Yes (J09),Certain,
+B015,BLACK,,Page join J10 (page 2 left edge),"TO WINDSHIELD WIPER DOOR RELAY plug - pin 2 (553,3047)",,2,Yes (J10),Certain,
+B016,LT. BLUE,,Page join J11 (page 2 left edge),"BH-3 cavity (772,916)",,2,Yes (J11),Certain,
+B017,LT. BLUE,,Page join J12 (page 2 left edge),"TO WINDSHIELD WIPER DOOR RELAY plug - pin 4 (535,3076)",,2,Yes (J12),Certain,
+B018,WHT.,,Page join J13 (page 2 left edge),"STOPLIGHT SWITCH - terminal 1 (940,1790)",,2,Yes (J13),Certain,
+B019,(none),,Page join J14 (page 2 left edge),"FLASHER - terminal 1 (596,1961)",,2,Yes (J14),Unclear,no color label on either page
+B020,DK. BLUE,,Page join J15 (page 2 left edge),"BH-1 cavity (768,609)",,2,Yes (J15),Certain,
+B021,LT. BL,,Page join J16 (page 2 left edge),"BH-1 cavity (768,577)",,2,Yes (J16),Certain,
+B022,BLACK,,Page join J17 (page 2 left edge),"BH-1 cavity (850,610)",,2,Yes (J17),Certain,
+B023,PURPLE,,Page join J18 (page 2 left edge),"NEUTRAL SAFETY SW. - pin 2 (lead end 872,1985)",dashed lead into switch,2,Yes (J18),Inferred,last part into the switch is drawn dashed
+B024,BROWN,,Page join J19 (page 2 left edge),"BH-1 cavity (768,642)",,2,Yes (J19),Certain,
+B025,PINK,,Page join J20 (page 2 left edge),"S21 PINK tee (692,2103)",,2,Yes (J20),Certain,
+B026,PINK,,S21 PINK tee,"BH-3 cavity (827,926)",,2,No,Certain,
+B027,PINK,,S21 PINK tee,"FB fuse block terminal (761,2906)",,2,No,Certain,fuse block confirmed by owner; terminal named by position
+B028,(none),,Page join J21 (page 2 left edge),"W. WIPER SOLENOID - terminal 2 (794,1714)",,2,Yes (J21),Unclear,no label on page 2; page-1 side is on the BLACK ground net
+B029,LT. GRN.,,Page join J23 (page 2 left edge),"BACKUP LT. SW. - terminal 1 (805,2207)","2-pin connector pin (528,2207)",2,Yes (J23),Certain,
+B030,BLACK,,Page join J24 (page 2 left edge),"WIND. WIPER OVERRIDE SW. - terminal 2 (662,1689)",,2,Yes (J24),Certain,
+B031,PINK,,Page join J25 (page 2 left edge),"BH-3 cavity (792,927)",,2,Yes (J25),Certain,
+B032,BLACK,,Page join J26 (page 2 left edge),"BH-3 cavity (850,942)",,2,Yes (J26),Certain,small jog right of the block
+B033,BROWN,,Page join J27 (page 2 left edge),"FB fuse block terminal (534,2490)",,2,Yes (J27),Certain,fuse block confirmed by owner; terminal named by position
+B034,ORANGE,,Page join J28 (page 2 left edge),"FB fuse block terminal (669,2549)",,2,Yes (J28),Certain,fuse block confirmed by owner; terminal named by position
+B035,ORANGE,,Page join J29 (page 2 left edge),"FB fuse block terminal (693,2542)",,2,Yes (J29),Certain,fuse block confirmed by owner; terminal named by position
+B036,DK. GRN,,Page join J30 (page 2 left edge),"FB fuse block terminal (761,2542)",,2,Yes (J30),Certain,fuse block confirmed by owner; terminal named by position
+B037,ORANGE,,Page join J31 (page 2 left edge),"FB fuse block terminal (646,2578)",,2,Yes (J31),Certain,fuse block confirmed by owner; terminal named by position
+B038,BROWN,,Page join J32 (page 2 left edge),"FB fuse block terminal (659,2877)",,2,Yes (J32),Certain,fuse block confirmed by owner; terminal named by position
+B039,DK. GRN.,,Page join J33 (page 2 left edge),"BH-1 cavity (808,605)",,2,Yes (J33),Certain,
+B040,PINK,,Page join J34 (page 2 left edge),"FB fuse block terminal (761,2875)",,2,Yes (J34),Certain,fuse block confirmed by owner; terminal named by position
+B041,BLK-WHT,WHITE,Page join J35 (page 2 left edge),"BH-1 cavity (826,590)",,2,Yes (J35),Certain,printed BLACK-WHITE near the block
+B042,BROWN,,Page join J36 (page 2 left edge),"FB fuse block terminal (694,2905)",,2,Yes (J36),Certain,fuse block confirmed by owner; terminal named by position
+B043,BLACK,,Page join J37 (page 2 left edge),"TO WINDSHIELD WIPER DOOR RELAY plug - pin 3 (575,3043)",,2,Yes (J37),Certain,
+B044,BLK-WHT,WHITE,Page join J38 (page 2 left edge),"TO WINDSHIELD WIPER DOOR RELAY plug - pin 1 (553,3019)",,2,Yes (J38),Certain,label is 180 px in from the edge; page-1 side has no label and traces to the BLACK ground net
+B045,(none),,Page join J40 (page 2 left edge),STARTER SOLENOID - battery stud,"heavy cable across top, down x=1170",2,Yes (J40),Inferred,"heavy line, no color label"
+B046,BLACK,,"BH-2 connector block (upper right) cavity (970,611)","HORN RELAY connector - pin 2 (1626,1247)",,2,No,Certain,
+B047,BLK-WHITE,WHITE,"BH-2 cavity (989,589)","FL-A fusible link point (1420,1048)",,2,No,Certain,
+B048,ORANGE,,FL-A fusible link point,"JUNCTION BLOCK - left terminal (1457,1266)",,2,No,Certain,ORANGE arrow points at this vertical run
+B049,RED,,"BH-2 cavity (1046,678)","FL-B fusible link point on same run (1523,1015)",,2,No,Certain,FUSIBLE LINK arrow points at the dot on this run
+B050,BLACK,,FL-B fusible link point,"JUNCTION BLOCK - left terminal (1457,1266)",,2,No,Inferred,"BLACK is printed with an arrow at the bend (1539,1158)"
+B051,DK. GRN,,"BH-2 cavity (1009,605)","TEMP. GAUGE (ENG. UNIT) (1291,1982)",,2,No,Certain,
+B052,TAN,,"BH-2 cavity (1024,591)",BRAKE FAILURE WARNING SWITCH - single terminal,,2,No,Certain,switch grounds through its body (owner)
+B053,LT. GRN,,"BH-2 cavity (1007,621)",L. LOW BEAM headlamp connector - terminal at y732,,2,No,Certain,
+B054,LT. GREEN,,"BH-2 cavity (1007,621)",L. HIGH BEAM headlamp - terminal at y894,,2,No,Certain,"same run, branch down x=2021"
+B055,LT. GREEN,,"BH-2 cavity (1007,621)",R. LOW BEAM headlamp connector - terminal at y2767,,2,No,Certain,"same run, branch down x=1855"
+B056,LT. GREEN,,R. LOW BEAM headlamp connector - terminal at y2767,R. HIGH BEAM headlamp - terminal at y2535,,2,No,Inferred,short link ends just short of the low-beam connector
+B057,PINK-BLACK,BLACK,"BH-2 cavity (990,638)","HORN RELAY connector - pin 1 (1626,1223)",,2,No,Certain,printed PINK-BLK. near the relay
+B058,BROWN,,"BH-2 cavity (1023,638)","S22 BROWN splice (1889,650)",,2,No,Certain,
+B059,BROWN,,S22 BROWN splice,L. MARKER LT. - terminal 1 (y414),,2,No,Certain,
+B060,BROWN,,S22 BROWN splice,R. MARKER LT. - terminal 2 (y3077),,2,No,Certain,
+B061,BROWN,,S22 BROWN splice,R. PARKING LIGHT - terminal at y2270,,2,No,Certain,
+B062,BROWN,,S22 BROWN splice,L. PARKING LIGHT - terminal at y1171,,2,No,Certain,"runs down x=1658; the run also extends up to (1658,519) beside the brake switch and stops there, not connected (owner)"
+B063,LT. BL / LT. BLUE,,"BH-1 cavity (768,577)","BH-2 cavity (1048,580)","connector mating (mirror image, per owner)",2,No,Inferred,BH-2 side has no label of its own
+B064,TAN,,"BH-2 cavity (959,668)",L. LOW BEAM headlamp connector - terminal at y694,,2,No,Certain,
+B065,TAN,,"BH-2 cavity (959,668)",R. LOW BEAM headlamp connector - terminal at y2732,,2,No,Certain,"same run, branch down x=1820"
+B066,LT. BLUE,,"BH-2 cavity (1048,580)",L. DIRECTION SIGNAL lamp - terminal at y1107,,2,No,Inferred,"label is on the lamp end only; small jog at (1700,817)"
+B067,DK. BLUE,,"BH-2 cavity (1048,612)",R. DIRECTION SIGNAL lamp - terminal at y2335,,2,No,Inferred,"label is on the lamp end only; small jog at (1735,760)"
+B068,BROWN-WHITE,WHITE,"BH-2 cavity (1046,646)",ALTERNATOR REGULATOR connector - terminal 4,,2,No,Certain,
+B069,BLACK,,L. MARKER LT. - terminal 2 (y447),"S23 ""ALL BLACK"" star splice (1956,1725)",,2,No,Inferred,color from ALL BLACK note
+B070,BLACK,,"L. LOW BEAM headlamp - ground lead (2019,629)","S23 ""ALL BLACK"" star splice",,2,No,Certain,
+B071,(none),,L. LOW BEAM headlamp connector - terminal at y657,L. HIGH BEAM headlamp - terminal at y956,,2,No,Unclear,no label; probably the continuation of the BLACK ground lead
+B072,BLACK,,L. PARKING / DIRECTION SIGNAL lamp - terminal at y1139,"S23 ""ALL BLACK"" star splice",,2,No,Inferred,
+B073,BLACK,,R. PARKING / DIRECTION SIGNAL lamp - terminal at y2302,"S23 ""ALL BLACK"" star splice",,2,No,Inferred,
+B074,BLACK,,R. LOW BEAM headlamp connector - terminal at y2701,"S23 ""ALL BLACK"" star splice",,2,No,Inferred,
+B075,BLACK,,R. LOW BEAM headlamp connector - terminal at y2701,R. HIGH BEAM headlamp - terminal at y2470,,2,No,Inferred,short link ends just short of the low-beam connector
+B076,BLACK,,R. MARKER LT. - terminal 1 (y3046),"S23 ""ALL BLACK"" star splice",,2,No,Certain,
+B077,BLACK,,"S23 ""ALL BLACK"" star splice",G20 / G21 ground symbols right of the star,,2,No,Certain,
+B078,BLK.,,"S23 ""ALL BLACK"" star splice","ALTERNATOR / REGULATOR ground (G22 at 1716,1640 and alternator frame)",,2,No,Certain,
+B079,DK. GREEN,,"HORN RELAY connector - pin 4 (1620,1283)","L. HORN - terminal 1 (2013,1385)",,2,No,Certain,
+B080,DK. GREEN,,"L. HORN - terminal 2 (2012,1397)","R. HORN (2012,2103)",,2,No,Certain,
+B081,RED,,"JUNCTION BLOCK - right terminal (1565,1273)","ALTERNATOR - B terminal (1292,1883)",,2,No,Certain,heavy line
+B082,RED,,"tap on the heavy RED run (1287,1631)",ALTERNATOR REGULATOR connector - terminal 3,,2,No,Inferred,short unlabeled stub
+B083,DK. BLUE,,ALTERNATOR REGULATOR connector - terminal F,ALTERNATOR - F terminal,,2,No,Certain,
+B084,WHITE,,ALTERNATOR REGULATOR connector - terminal 2,ALTERNATOR - R terminal,,2,No,Certain,
+B085,BLACK,,"BH-4 connector block (lower right) cavity (966,942)","FL-C fusible link splice (1023,1077)",,2,No,Certain,heavy line; FUSIBLE LINK note
+B086,ORANGE,,FL-C fusible link splice,"S24 RED splice (1018,1212)",,2,No,Certain,
+B087,RED,,S24 RED splice,"JUNCTION BLOCK - middle terminal (1516,1266)",,2,No,Certain,heavy line
+B088,RED,,S24 RED splice,"FL-D ""FUSIBLE LINK BROWN"" section near starter",,2,No,Certain,
+B089,BROWN,,FL-D fusible link section,"STARTER SOLENOID - battery stud (1583,2805)",,2,No,Certain,printed FUSIBLE LINK BROWN
+B090,PURPLE,,"BH-4 cavity (958,963)","STARTER SOLENOID - S terminal (1648,2913)",,2,No,Certain,
+B091,WHITE-RED-BLACK,RED / BLACK,"BH-4 cavity (991,926)",COIL - (+) terminal,,2,No,Certain,
+B092,YELLOW,,COIL - (+) terminal,"STARTER SOLENOID - R terminal (1554,2870)",,2,No,Certain,
+B093,(none),,COIL - (-) terminal,BREAKER (distributor points),,2,No,Unclear,no color label
+B094,(none),,COIL - center tower,DISTRIBUTOR CAP - center tower,,2,No,Inferred,"high-tension lead, no color label"
+B095,ORANGE,,"BH-4 cavity (1024,926)","BLOWER MOTOR - terminal 1 (922,2836)",,2,No,Certain,
+B096,BLACK,,"WIPER / WASHER connector row - position 5 (1456,493)","BLOWER MOTOR - terminal 2 (913,2870)",,2,No,Inferred,one unbroken line on the scan; BLACK label near the top only
+B097,BLACK,,"BLOWER MOTOR - terminal 3 (937,2906)","STARTER frame ground mark (1135,2957)",,2,No,Certain,
+B098,BRN-WHT,WHITE,"WIPER / WASHER connector row - position 2 (1356,493)","BH-4 cavity (1008,935)",,2,No,Certain,
+B099,(none),,"WIPER / WASHER connector row - position 2 (1356,438)","""TO LIMIT SWITCH"" arrow (1536,371)",,2,No,Unclear,no color label; line passes through position 2
+B100,BLACK,,"WIPER / WASHER connector row - position 1 (1326,471)","WIPER / WASHER connector row - position 4 upper pin (1420,456)",,2,No,Certain,jumper over the top
+B101,BROWN,,"WIPER / WASHER connector row - position 3 (1386,493)","BH-4 cavity (991,961)",,2,No,Certain,
+B102,RED,,"WIPER / WASHER connector row - position 4 lower pin (1419,493)","BH-4 cavity (1047,891)",,2,No,Certain,
+B103,LT. GRN.,,"WIPER / WASHER connector row - position 6 (1489,493)","BH-4 cavity (1046,970)",,2,No,Certain,
+B104,YELLOW,,"WIPER / WASHER connector row - position 7 (1525,493)","BH-4 cavity (1023,958)",,2,No,Certain,
+B105,YELLOW,,"WIPER / WASHER connector row - position 9, empty square (1587,493)","BH-4 cavity (1023,958)","splice dot (1587,549)",2,No,Certain,joins the position-7 YELLOW at the dot
+B106,LT. BLUE,,"WIPER / WASHER connector row - position 8 (1555,493)","BH-4 cavity (1045,917)",,2,No,Certain,
+B107,DK. BLUE,,"WIPER / WASHER connector row - position 10, empty square (1624,493)","BH-4 cavity (1046,946)",,2,No,Certain,
+B108,BRN-DK.BL.-WHT.,DK. BLUE / WHITE,"BH-3 cavity (842,946)","WIND. WIPER OVERRIDE SW. - terminal 1 (660,1662)",,2,No,Certain,
+B109,BROWN,,"BH-3 bottom-row cavity (lead 795,996)","W. WIPER SOLENOID - terminal 1 (795,1701)",,2,No,Certain,
+B110,YELLOW,,"BH-3 bottom-row cavity (lead 762,997)","FB fuse block terminal (628,2889)","jog at (780,2290)",2,No,Unclear,two YELLOW pieces meet at a small jog; fuse-block terminal by position only
+B111,PURPLE,,"BH-3 bottom-row cavity (lead 830,998)","NEUTRAL SAFETY SW. - pin 1 (lead end 872,1948)",dashed lead into switch,2,No,Inferred,last part into the switch is drawn dashed
+B112,ORANGE,,"STOPLIGHT SWITCH - terminal 2 (940,1816)","FB fuse block terminals (556,2449) and (642,2449)",,2,No,Unclear,run ends on two fuse-block points; labels ORG and ORANGE
+B113,PINK,,"FLASHER - terminal 2 (596,1974)","FB fuse block terminal (695,2845)",,2,No,Certain,fuse block confirmed by owner; terminal named by position
+B114,PINK,,"FB fuse block terminal (726,2875)","BACKUP LT. SW. - terminal 2 (815,2235)","2-pin connector pin (512,2235)",2,No,Unclear,PINK run stops just left of the connector pin
+B115,YELLOW,,"FB fuse block terminal (641,2868)","TO WINDSHIELD WIPER DOOR RELAY plug - pin 5 (535,3103)",,2,No,Certain,fuse block confirmed by owner; terminal named by position
+B116,(none),,DISTRIBUTOR CAP - tower 1,spark plug terminal 1,,2,No,Inferred,"high-tension lead, no color label"
+B117,(none),,DISTRIBUTOR CAP - tower 2,spark plug terminal 2,,2,No,Inferred,"high-tension lead, no color label"
+B118,(none),,DISTRIBUTOR CAP - tower 3,spark plug terminal 3,,2,No,Unclear,"high-tension lead, no color label; path crosses the BREAKER drawing"
+B119,(none),,DISTRIBUTOR CAP - tower 4,spark plug terminal 4,,2,No,Inferred,"high-tension lead, no color label"
+B120,(none),,DISTRIBUTOR CAP - tower 5,spark plug terminal 5,,2,No,Inferred,"high-tension lead, no color label"
+B121,(none),,DISTRIBUTOR CAP - tower 6,spark plug terminal 6,,2,No,Inferred,"high-tension lead, no color label"
+B122,(none),,DISTRIBUTOR CAP - tower 7,spark plug terminal 7,,2,No,Inferred,"high-tension lead, no color label"
+B123,(none),,DISTRIBUTOR CAP - tower 8,spark plug terminal 8,,2,No,Inferred,"high-tension lead, no color label"
+B124,DK. BLUE,,"BH-1 cavity (768,609)","BH-2 cavity (1048,612)","connector mating (mirror image, per owner)",2,No,Inferred,
+B125,BROWN / BROWN-WHITE,,"BH-1 cavity (768,642)","BH-2 cavity (1046,646)","connector mating (mirror image, per owner)",2,No,Inferred,
+B126,RED,,"BH-1 cavity (767,675)","BH-2 cavity (1046,678)","connector mating (mirror image, per owner)",2,No,Inferred,
+B127,TAN,,"BH-1 cavity (792,590)","BH-2 cavity (1024,591)","connector mating (mirror image, per owner)",2,No,Inferred,
+B128,BROWN,,"BH-1 cavity (792,635)","BH-2 cavity (1023,638)","connector mating (mirror image, per owner)",2,No,Inferred,
+B129,DK. GRN. / DK. GRN,,"BH-1 cavity (808,605)","BH-2 cavity (1009,605)","connector mating (mirror image, per owner)",2,No,Inferred,
+B130,LT. GRN. / LT. GRN,,"BH-1 cavity (808,616)","BH-2 cavity (1007,621)","connector mating (mirror image, per owner)",2,No,Inferred,
+B131,BLK-WHT / BLK-WHITE,,"BH-1 cavity (826,590)","BH-2 cavity (989,589)","connector mating (mirror image, per owner)",2,No,Inferred,
+B132,PINK / PINK-BLACK,,"BH-1 cavity (827,638)","BH-2 cavity (990,638)","connector mating (mirror image, per owner)",2,No,Inferred,
+B133,BLACK,,"BH-1 cavity (850,610)","BH-2 cavity (970,611)","connector mating (mirror image, per owner)",2,No,Inferred,
+B134,TAN,,"BH-1 cavity (859,668)","BH-2 cavity (959,668)","connector mating (mirror image, per owner)",2,No,Inferred,
+B135,RED,,"BH-3 cavity (771,889)","BH-4 cavity (1047,891)","connector mating (mirror image, per owner)",2,No,Inferred,
+B136,LT. BLUE,,"BH-3 cavity (772,916)","BH-4 cavity (1045,917)","connector mating (mirror image, per owner)",2,No,Inferred,
+B137,DK. BLUE,,"BH-3 cavity (768,943)","BH-4 cavity (1046,946)","connector mating (mirror image, per owner)",2,No,Inferred,
+B138,BLACK / LT. GRN.,,"BH-3 cavity (767,968)","BH-4 cavity (1046,970)","connector mating (mirror image, per owner)",2,No,Inferred,color changes across the block as printed
+B139,PINK / ORANGE,,"BH-3 cavity (792,927)","BH-4 cavity (1024,926)","connector mating (mirror image, per owner)",2,No,Inferred,color changes across the block as printed
+B140,YELLOW,,"BH-3 bottom-row cavity (lead 762,997)","BH-4 cavity (1023,958)","connector mating (mirror image, per owner)",2,No,Inferred,row taken from the diagonal lead-in
+B141,PINK / WHITE-RED-BLACK,,"BH-3 cavity (827,926)","BH-4 cavity (991,926)","connector mating (mirror image, per owner)",2,No,Inferred,color changes across the block as printed
+B142,BROWN,,"BH-3 bottom-row cavity (lead 795,996)","BH-4 cavity (991,961)","connector mating (mirror image, per owner)",2,No,Inferred,row taken from the diagonal lead-in
+B143,BLACK,,"BH-3 cavity (850,942)","BH-4 cavity (966,942)","connector mating (mirror image, per owner)",2,No,Inferred,BH-4 side is the fusible link
+B144,PURPLE,,"BH-3 bottom-row cavity (lead 830,998)","BH-4 cavity (958,963)","connector mating (mirror image, per owner)",2,No,Inferred,row taken from the diagonal lead-in
+B145,BRN-DK.BL.-WHT. / BRN-WHT,,"BH-3 cavity (842,946)","BH-4 cavity (1008,935)","connector mating (mirror image, per owner)",2,No,Inferred,both sit between columns and are the only cavities left unpaired; positions do not mirror exactly

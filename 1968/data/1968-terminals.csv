@@ -1,0 +1,445 @@
+Terminal / splice / ground / connector cavity,Page,Wires attached
+"AMMETER - pin 1 (1166,2929)",1,1
+"AMMETER - pin 2 (1166,2953)",1,1
+BATTERY - (+) post,1,1
+"BEAM SEL. SW. - feed terminal (1716,592)",1,1
+"BEAM SEL. SW. - terminal 1 (1723,464)",1,1
+"BEAM SEL. SW. - terminal 2 (1723,527)",1,1
+"BEAM SEL. SW. - terminal 3 (1723,557)",1,1
+"CIGAR LIGHTER (1166,2721)",1,1
+"CIGAR LTR. LIGHT lamp (1166,2745)",1,1
+"CLOCK (1166,2326)",1,1
+"CONSOLE GROUND - lower lead (1166,2901)",1,1
+"CONSOLE GROUND - upper lead (1166,2873)",1,1
+"CONSOLE LIGHT lamp (1166,2272)",1,1
+"CONSOLE LIGHT lamp (1166,2351)",1,1
+"CONSOLE LIGHT lamp (1166,2457)",1,1
+"CONSOLE LIGHTS lamp 1 (1166,2981)",1,1
+"CONSOLE LIGHTS lamp 2 (1189,3031)",1,1
+"DM dome connector, lower half - pin L",1,2
+"DM dome connector, lower half - pin L (668,1878)",1,1
+"DM dome connector, lower half - pin R",1,2
+"DM dome connector, lower half - pin R (696,1876)",1,1
+"DM dome connector, upper half - pin L",1,2
+"DM dome connector, upper half - pin L (669,1812)",1,1
+"DM dome connector, upper half - pin R",1,2
+"DM dome connector, upper half - pin R (696,1812)",1,1
+"DOOR AJAR LIGHT - terminal 1 (1166,2219)",1,1
+"DOOR AJAR LIGHT - terminal 2 (1166,2246)",1,1
+DS connector - wire position 1 (y1802),1,1
+DS connector - wire position 10 (y2037; HORN BUTTON arrow points at this end of the connector),1,1
+DS connector - wire position 3 (y1851),1,1
+DS connector - wire position 4 (y1879),1,1
+DS connector - wire position 5 (y1907),1,1
+DS connector - wire position 6 (y1933),1,1
+DS connector - wire position 7 (y1958),1,1
+DS connector - wire position 8 (y1984),1,1
+DS connector - wire position 9 (y2011),1,1
+DS direction signal & hazard sw. connector - wire position 2 (y1826),1,1
+"G1 ground symbol (upper left, y488/521)",1,1
+"G2 ground symbol (105,1048)",1,2
+"G3 ground symbol (130,1512)",1,1
+"G4 ground symbol (117,2332) - lower lead",1,1
+"G4 ground symbol (117,2332) - upper lead",1,1
+"G5 ground symbol (115,2990)",1,1
+"G6 ground symbol (1858,2506)",1,1
+GAS GAUGE (TANK UNIT) - terminal 1,1,1
+GAS GAUGE (TANK UNIT) - terminal 2,1,1
+"GAS GAUGE (console) - terminal 1 (1166,2403)",1,1
+"GAS GAUGE (console) - terminal 2 (1166,2429)",1,1
+"GLOVE COMPT. LT. & SW. - terminal 1 (529,1701)",1,1
+"GLOVE COMPT. LT. & SW. - terminal 2 (564,1701)",1,1
+"HEATER LT. - terminal 1 (1166,2509)",1,1
+"HEATER LT. - terminal 2 (1166,2537)",1,1
+"HEATER SWITCH - pin 1 (left column, top)",1,1
+"HEATER SWITCH - pin 2 (left column, middle)",1,1
+"HEATER SWITCH - pin 3 (left column, bottom)",1,1
+"HEATER SWITCH - pin 4 (middle column, top)",1,1
+HEATER SWITCH - pin 6 (right),1,1
+"HIGH BEAM IND. lamp (1166,1247)",1,1
+"IGNITION SW. LT. - terminal 1 (1166,1641)",1,1
+"IGNITION SW. LT. - terminal 2 (1166,1668)",1,1
+IGNITION SWITCH - blade tab 1,1,1
+IGNITION SWITCH - blade tab 2,1,1
+"IGNITION SWITCH - left terminal (1166,2195)",1,1
+"IGNITION SWITCH - lower-left terminal (1206,2169)",1,1
+"IGNITION SWITCH - lower-right terminal (1206,2143)",1,1
+IGNITION SWITCH - top terminal,1,1
+"INSTR. LIGHT lamp (1166,983)",1,1
+"INSTR. LT. lamp (1166,1034)",1,1
+"INSTRUMENT LIGHTS lamp (1166,1141)",1,1
+"INSTRUMENT LIGHTS lamp (1166,1192)",1,1
+"INSTRUMENT LIGHTS lamp (1166,1300)",1,1
+"INSTRUMENT LIGHTS lamp (1166,1351)",1,1
+"INSTRUMENT LIGHTS lamp (1166,1455)",1,1
+"INSTRUMENT LIGHTS lamp (1166,1510)",1,1
+L. BACKUP LIGHT 2-pin connector - pin 1,1,1
+L. BACKUP LIGHT 2-pin connector - pin 2,1,1
+"L. COURT. LIGHT - terminal 1 (1161,716)",1,1
+"L. COURT. LIGHT - terminal 2 (1161,742)",1,1
+"L. DIRECT. IND. lamp (1166,1088)",1,1
+"L. DOME LT. (EXC. CONVT.) - terminal 1 (726,841)",1,1
+"L. DOME LT. (EXC. CONVT.) - terminal 2 (761,841)",1,1
+L. DOOR AJAR WRNG. SW. - terminal 1,1,1
+L. DOOR AJAR WRNG. SW. - terminal 2,1,1
+"L. DOOR SWITCH - terminal 1 (1750,416)",1,1
+"L. DOOR SWITCH - terminal 2 (1783,446)",1,1
+L. MARKER LT. - terminal 1,1,1
+L. MARKER LT. - terminal 2,1,1
+L. TAIL LIGHT / STOPLIGHTS & DIRECTION SIGNALS lamp A (upper) - tail terminal,1,1
+L. TAIL LIGHT lamp B (lower) - tail terminal,1,1
+L. lamp A (upper) - stop/direction terminal,1,1
+L. lamp B (lower) - stop/direction terminal,1,1
+LICENSE LIGHT,1,1
+"LIGHT SWITCH connector - pin 1 (1103,823)",1,2
+"LIGHT SWITCH connector - pin 2 (1128,842)",1,1
+"LIGHT SWITCH connector - pin 3 (1128,877)",1,1
+"LIGHT SWITCH connector - pin 5 (1227,873)",1,1
+"LIGHT SWITCH connector - pin 6 (1187,914)",1,2
+"LIGHT SWITCH connector - pin 7 (1230,933)",1,1
+"PARKING BRAKE WRNG. SWITCH (1166,3061)",1,1
+"PKG. BRAKE WRNG. LT. - terminal 1 (1166,1562)",1,1
+"PKG. BRAKE WRNG. LT. - terminal 2 (1166,1589)",1,1
+Page join J01 (page 1 right edge),1,1
+Page join J02 (page 1 right edge),1,1
+Page join J03 (page 1 right edge),1,1
+Page join J04 (page 1 right edge),1,1
+Page join J05 (page 1 right edge),1,1
+Page join J06 (page 1 right edge),1,1
+Page join J07 (page 1 right edge),1,1
+Page join J08 (page 1 right edge),1,1
+Page join J09 (page 1 right edge),1,1
+Page join J10 (page 1 right edge),1,1
+Page join J11 (page 1 right edge),1,1
+Page join J12 (page 1 right edge),1,1
+Page join J13 (page 1 right edge),1,1
+Page join J14 (page 1 right edge),1,1
+Page join J15 (page 1 right edge),1,1
+Page join J16 (page 1 right edge),1,1
+Page join J17 (page 1 right edge),1,1
+Page join J18 (page 1 right edge),1,1
+Page join J19 (page 1 right edge),1,1
+Page join J20 (page 1 right edge),1,1
+Page join J21 (page 1 right edge),1,1
+Page join J22 (page 1 right edge),1,1
+Page join J23 (page 1 right edge),1,1
+Page join J24 (page 1 right edge),1,1
+Page join J25 (page 1 right edge),1,1
+Page join J26 (page 1 right edge),1,1
+Page join J27 (page 1 right edge),1,1
+Page join J28 (page 1 right edge),1,1
+Page join J29 (page 1 right edge),1,1
+Page join J30 (page 1 right edge),1,1
+Page join J31 (page 1 right edge),1,1
+Page join J32 (page 1 right edge),1,1
+Page join J33 (page 1 right edge),1,1
+Page join J34 (page 1 right edge),1,1
+Page join J35 (page 1 right edge),1,1
+Page join J36 (page 1 right edge),1,1
+Page join J37 (page 1 right edge),1,1
+Page join J38 (page 1 right edge),1,1
+Page join J39 (page 1 right edge),1,1
+Page join J40 (page 1 right edge),1,1
+R. BACKUP LIGHT 2-pin connector - pin 1,1,1
+R. BACKUP LIGHT 2-pin connector - pin 2,1,1
+"R. COURTESY LT. - terminal 1 (1166,3086)",1,1
+"R. COURTESY LT. - terminal 2 (1166,3112)",1,1
+"R. DIRECTION IND. lamp (1166,1406)",1,1
+"R. DOME LT. (EXC. CONVT.) - terminal 1 (665,2950)",1,1
+"R. DOME LT. (EXC. CONVT.) - terminal 2 (698,2950)",1,1
+R. DOOR AJAR WRNG. SW. - terminal 1,1,1
+R. DOOR AJAR WRNG. SW. - terminal 2,1,1
+"R. DOOR SW. (1722,3108)",1,1
+R. MARKER LT. - terminal 1,1,1
+R. MARKER LT. - terminal 2,1,1
+R. TAIL LIGHT lamp C (upper) - tail terminal,1,1
+R. TAIL LIGHT lamp D (lower) - tail terminal,1,1
+R. lamp C (upper) - stop/direction terminal,1,1
+R. lamp D (lower) - stop/direction terminal,1,1
+"RB-L cavity A1 (833,523)",1,2
+"RB-L cavity A3 (835,590)",1,2
+"RB-L cavity A4 (837,621)",1,2
+"RB-L cavity A5 (838,654)",1,2
+"RB-L cavity A6 (839,688)",1,2
+"RB-L cavity B1 (858,533)",1,2
+"RB-L cavity B3 (850,589)",1,2
+"RB-L cavity B4 (851,620)",1,1
+"RB-L rear body connector, left half, cavity B4 (851,620)",1,1
+"RB-R cavity A1 (1052,531)",1,1
+"RB-R cavity A3 (1066,589)",1,2
+"RB-R cavity A4 (1066,620)",1,2
+"RB-R cavity B1 (1081,523)",1,2
+"RB-R cavity B3 (1081,590)",1,2
+"RB-R cavity B4 (1084,621)",1,2
+"RB-R cavity B5 (1082,654)",1,2
+"RB-R cavity B6 (1083,688)",1,2
+"RB-R rear body connector, right half, cavity A1 (1052,531)",1,1
+"RC connector - pin 2 (578,1842)",1,1
+"RC rear-compartment 2-pin connector - pin 1 (574,1809)",1,1
+REAR COMPT. LT. & SW. (CONVT. ONLY) - terminal 1,1,1
+REAR COMPT. LT. & SW. (CONVT. ONLY) - terminal 2,1,1
+"S1 ""ALL BLACK"" star splice",1,8
+"S1 ""ALL BLACK"" star splice (287,1512)",1,1
+"S10 ""ALL GRAY"" star splice",1,10
+"S10 ""ALL GRAY"" star splice (1300,1310)",1,1
+S11 GRAY star splice,1,7
+"S11 GRAY star splice (1296,2508)",1,1
+S12 BLACK star splice,1,8
+"S12 BLACK star splice (1423,2486)",1,1
+S13 PINK splice,1,4
+"S13 PINK splice (1489,2800)",1,1
+S14 BROWN splice,1,2
+"S14 BROWN splice (1818,2089)",1,1
+S2 BROWN splice,1,7
+"S2 BROWN splice (366,885)",1,1
+S3 YELLOW splice,1,2
+"S3 YELLOW splice (430,686)",1,1
+S4 LT. GREEN splice,1,2
+"S4 LT. GREEN splice (497,1115)",1,1
+S5 BLACK splice dot,1,2
+"S5 BLACK splice dot (596,1511)",1,1
+S6 LT. BLUE splice,1,2
+"S6 LT. BLUE splice (631,523)",1,1
+S7 DK. GREEN splice,1,2
+"S7 DK. GREEN splice (467,2694)",1,1
+S8 WHITE splice,1,4
+"S8 WHITE splice (1418,742)",1,1
+S9 ORANGE splice,1,4
+"S9 ORANGE splice (1915,2721)",1,1
+"SPDMTR. GRD. (1166,1008)",1,1
+"TACHOMETER GRD. (1166,1616)",1,1
+"TEMPERATURE GAUGE - pin 1 (1166,2798)",1,1
+"TEMPERATURE GAUGE - pin 2 (1166,2824)",1,1
+"TEMPERATURE GAUGE - pin 3 (1166,2849)",1,1
+"TO HEATER RESISTOR connector - lower-left pin (1499,3019)",1,1
+"TO HEATER RESISTOR connector - lower-right pin (1544,3020)",1,1
+"TO HEATER RESISTOR connector - top pin (1523,2990)",1,1
+"WINDSHIELD WIPER SWITCH - pin 1 (1166,1694)",1,1
+"WINDSHIELD WIPER SWITCH - pin 2 (1166,1722)",1,1
+"WINDSHIELD WIPER SWITCH - pin 3 (1166,1748)",1,1
+"WINDSHIELD WIPER SWITCH - pin 3, second wire (1166,1775)",1,1
+"""TO LIMIT SWITCH"" arrow (1536,371)",2,1
+"ALTERNATOR - B terminal (1292,1883)",2,1
+ALTERNATOR - F terminal,2,1
+ALTERNATOR - R terminal,2,1
+"ALTERNATOR / REGULATOR ground (G22 at 1716,1640 and alternator frame)",2,1
+ALTERNATOR REGULATOR connector - terminal 2,2,1
+ALTERNATOR REGULATOR connector - terminal 3,2,1
+ALTERNATOR REGULATOR connector - terminal 4,2,1
+ALTERNATOR REGULATOR connector - terminal F,2,1
+"BACKUP LT. SW. - terminal 1 (805,2207)",2,1
+"BACKUP LT. SW. - terminal 2 (815,2235)",2,1
+"BH-1 cavity (767,675)",2,1
+"BH-1 cavity (768,577)",2,2
+"BH-1 cavity (768,609)",2,2
+"BH-1 cavity (768,642)",2,2
+"BH-1 cavity (792,590)",2,3
+"BH-1 cavity (792,635)",2,2
+"BH-1 cavity (808,605)",2,2
+"BH-1 cavity (808,616)",2,2
+"BH-1 cavity (826,590)",2,2
+"BH-1 cavity (827,638)",2,2
+"BH-1 cavity (850,610)",2,2
+"BH-1 cavity (859,668)",2,2
+"BH-1 connector block (upper left) cavity (767,675)",2,1
+"BH-2 cavity (1007,621)",2,4
+"BH-2 cavity (1009,605)",2,2
+"BH-2 cavity (1023,638)",2,2
+"BH-2 cavity (1024,591)",2,2
+"BH-2 cavity (1046,646)",2,2
+"BH-2 cavity (1046,678)",2,2
+"BH-2 cavity (1048,580)",2,2
+"BH-2 cavity (1048,612)",2,2
+"BH-2 cavity (959,668)",2,3
+"BH-2 cavity (970,611)",2,1
+"BH-2 cavity (989,589)",2,2
+"BH-2 cavity (990,638)",2,2
+"BH-2 connector block (upper right) cavity (970,611)",2,1
+"BH-3 bottom-row cavity (lead 762,997)",2,2
+"BH-3 bottom-row cavity (lead 795,996)",2,2
+"BH-3 bottom-row cavity (lead 830,998)",2,2
+"BH-3 cavity (767,968)",2,2
+"BH-3 cavity (768,943)",2,2
+"BH-3 cavity (771,889)",2,1
+"BH-3 cavity (772,916)",2,2
+"BH-3 cavity (792,927)",2,2
+"BH-3 cavity (827,926)",2,2
+"BH-3 cavity (842,946)",2,2
+"BH-3 cavity (850,942)",2,2
+"BH-3 connector block (lower left) cavity (771,889)",2,1
+"BH-4 cavity (1008,935)",2,2
+"BH-4 cavity (1023,958)",2,3
+"BH-4 cavity (1024,926)",2,2
+"BH-4 cavity (1045,917)",2,2
+"BH-4 cavity (1046,946)",2,2
+"BH-4 cavity (1046,970)",2,2
+"BH-4 cavity (1047,891)",2,2
+"BH-4 cavity (958,963)",2,2
+"BH-4 cavity (966,942)",2,1
+"BH-4 cavity (991,926)",2,2
+"BH-4 cavity (991,961)",2,2
+"BH-4 connector block (lower right) cavity (966,942)",2,1
+"BLOWER MOTOR - terminal 1 (922,2836)",2,1
+"BLOWER MOTOR - terminal 2 (913,2870)",2,1
+"BLOWER MOTOR - terminal 3 (937,2906)",2,1
+BRAKE FAILURE WARNING SWITCH - single terminal,2,1
+BREAKER (distributor points),2,1
+COIL - (+) terminal,2,2
+COIL - (-) terminal,2,1
+COIL - center tower,2,1
+DISTRIBUTOR CAP - center tower,2,1
+DISTRIBUTOR CAP - tower 1,2,1
+DISTRIBUTOR CAP - tower 2,2,1
+DISTRIBUTOR CAP - tower 3,2,1
+DISTRIBUTOR CAP - tower 4,2,1
+DISTRIBUTOR CAP - tower 5,2,1
+DISTRIBUTOR CAP - tower 6,2,1
+DISTRIBUTOR CAP - tower 7,2,1
+DISTRIBUTOR CAP - tower 8,2,1
+"FB fuse block terminal (534,2490)",2,1
+"FB fuse block terminal (628,2889)",2,1
+"FB fuse block terminal (641,2868)",2,1
+"FB fuse block terminal (646,2578)",2,1
+"FB fuse block terminal (659,2877)",2,1
+"FB fuse block terminal (669,2549)",2,1
+"FB fuse block terminal (692,2510)",2,1
+"FB fuse block terminal (693,2542)",2,1
+"FB fuse block terminal (694,2905)",2,1
+"FB fuse block terminal (695,2845)",2,1
+"FB fuse block terminal (726,2875)",2,1
+"FB fuse block terminal (753,2524)",2,1
+"FB fuse block terminal (761,2542)",2,1
+"FB fuse block terminal (761,2875)",2,1
+"FB fuse block terminal (761,2906)",2,1
+"FB fuse block terminals (556,2449) and (642,2449)",2,1
+FL-A fusible link point,2,1
+"FL-A fusible link point (1420,1048)",2,1
+FL-B fusible link point,2,1
+"FL-B fusible link point on same run (1523,1015)",2,1
+FL-C fusible link splice,2,1
+"FL-C fusible link splice (1023,1077)",2,1
+"FL-D ""FUSIBLE LINK BROWN"" section near starter",2,1
+FL-D fusible link section,2,1
+"FLASHER - terminal 1 (596,1961)",2,1
+"FLASHER - terminal 2 (596,1974)",2,1
+G20 / G21 ground symbols right of the star,2,1
+"HORN RELAY connector - pin 1 (1626,1223)",2,1
+"HORN RELAY connector - pin 2 (1626,1247)",2,1
+"HORN RELAY connector - pin 4 (1620,1283)",2,1
+"JUNCTION BLOCK - left terminal (1457,1266)",2,2
+"JUNCTION BLOCK - middle terminal (1516,1266)",2,1
+"JUNCTION BLOCK - right terminal (1565,1273)",2,1
+L. DIRECTION SIGNAL lamp - terminal at y1107,2,1
+L. HIGH BEAM headlamp - terminal at y894,2,1
+L. HIGH BEAM headlamp - terminal at y956,2,1
+"L. HORN - terminal 1 (2013,1385)",2,1
+"L. HORN - terminal 2 (2012,1397)",2,1
+"L. LOW BEAM headlamp - ground lead (2019,629)",2,1
+L. LOW BEAM headlamp connector - terminal at y657,2,1
+L. LOW BEAM headlamp connector - terminal at y694,2,1
+L. LOW BEAM headlamp connector - terminal at y732,2,1
+L. MARKER LT. - terminal 1 (y414),2,1
+L. MARKER LT. - terminal 2 (y447),2,1
+L. PARKING / DIRECTION SIGNAL lamp - terminal at y1139,2,1
+L. PARKING LIGHT - terminal at y1171,2,1
+"NEUTRAL SAFETY SW. - pin 1 (lead end 872,1948)",2,1
+"NEUTRAL SAFETY SW. - pin 2 (lead end 872,1985)",2,1
+Page join J01 (page 2 left edge),2,1
+Page join J02 (page 2 left edge),2,1
+Page join J03 (page 2 left edge),2,1
+Page join J04 (page 2 left edge),2,1
+Page join J05 (page 2 left edge),2,1
+Page join J06 (page 2 left edge),2,1
+Page join J07 (page 2 left edge),2,1
+Page join J08 (page 2 left edge),2,1
+Page join J09 (page 2 left edge),2,1
+Page join J10 (page 2 left edge),2,1
+Page join J11 (page 2 left edge),2,1
+Page join J12 (page 2 left edge),2,1
+Page join J13 (page 2 left edge),2,1
+Page join J14 (page 2 left edge),2,1
+Page join J15 (page 2 left edge),2,1
+Page join J16 (page 2 left edge),2,1
+Page join J17 (page 2 left edge),2,1
+Page join J18 (page 2 left edge),2,1
+Page join J19 (page 2 left edge),2,1
+Page join J20 (page 2 left edge),2,1
+Page join J21 (page 2 left edge),2,1
+Page join J22 (page 2 left edge),2,1
+Page join J23 (page 2 left edge),2,1
+Page join J24 (page 2 left edge),2,1
+Page join J25 (page 2 left edge),2,1
+Page join J26 (page 2 left edge),2,1
+Page join J27 (page 2 left edge),2,1
+Page join J28 (page 2 left edge),2,1
+Page join J29 (page 2 left edge),2,1
+Page join J30 (page 2 left edge),2,1
+Page join J31 (page 2 left edge),2,1
+Page join J32 (page 2 left edge),2,1
+Page join J33 (page 2 left edge),2,1
+Page join J34 (page 2 left edge),2,1
+Page join J35 (page 2 left edge),2,1
+Page join J36 (page 2 left edge),2,1
+Page join J37 (page 2 left edge),2,1
+Page join J38 (page 2 left edge),2,1
+Page join J39 (page 2 left edge),2,1
+Page join J40 (page 2 left edge),2,1
+R. DIRECTION SIGNAL lamp - terminal at y2335,2,1
+R. HIGH BEAM headlamp - terminal at y2470,2,1
+R. HIGH BEAM headlamp - terminal at y2535,2,1
+"R. HORN (2012,2103)",2,1
+R. LOW BEAM headlamp connector - terminal at y2701,2,2
+R. LOW BEAM headlamp connector - terminal at y2732,2,1
+R. LOW BEAM headlamp connector - terminal at y2767,2,2
+R. MARKER LT. - terminal 1 (y3046),2,1
+R. MARKER LT. - terminal 2 (y3077),2,1
+R. PARKING / DIRECTION SIGNAL lamp - terminal at y2302,2,1
+R. PARKING LIGHT - terminal at y2270,2,1
+S20 RED splice,2,4
+"S20 RED splice (533,673)",2,1
+S21 PINK tee,2,2
+"S21 PINK tee (692,2103)",2,1
+S22 BROWN splice,2,4
+"S22 BROWN splice (1889,650)",2,1
+"S23 ""ALL BLACK"" star splice",2,7
+"S23 ""ALL BLACK"" star splice (1956,1725)",2,1
+S24 RED splice,2,2
+"S24 RED splice (1018,1212)",2,1
+"STARTER SOLENOID - R terminal (1554,2870)",2,1
+"STARTER SOLENOID - S terminal (1648,2913)",2,1
+STARTER SOLENOID - battery stud,2,1
+"STARTER SOLENOID - battery stud (1583,2805)",2,1
+"STARTER frame ground mark (1135,2957)",2,1
+"STOPLIGHT SWITCH - terminal 1 (940,1790)",2,1
+"STOPLIGHT SWITCH - terminal 2 (940,1816)",2,1
+"TEMP. GAUGE (ENG. UNIT) (1291,1982)",2,1
+"TO WINDSHIELD WIPER DOOR RELAY plug - pin 1 (553,3019)",2,1
+"TO WINDSHIELD WIPER DOOR RELAY plug - pin 2 (553,3047)",2,1
+"TO WINDSHIELD WIPER DOOR RELAY plug - pin 3 (575,3043)",2,1
+"TO WINDSHIELD WIPER DOOR RELAY plug - pin 4 (535,3076)",2,1
+"TO WINDSHIELD WIPER DOOR RELAY plug - pin 5 (535,3103)",2,1
+"W. WIPER SOLENOID - terminal 1 (795,1701)",2,1
+"W. WIPER SOLENOID - terminal 2 (794,1714)",2,1
+"WIND. WIPER OVERRIDE SW. - terminal 1 (660,1662)",2,1
+"WIND. WIPER OVERRIDE SW. - terminal 2 (662,1689)",2,1
+"WIPER / WASHER connector row - position 1 (1326,471)",2,1
+"WIPER / WASHER connector row - position 10, empty square (1624,493)",2,1
+"WIPER / WASHER connector row - position 2 (1356,438)",2,1
+"WIPER / WASHER connector row - position 2 (1356,493)",2,1
+"WIPER / WASHER connector row - position 3 (1386,493)",2,1
+"WIPER / WASHER connector row - position 4 lower pin (1419,493)",2,1
+"WIPER / WASHER connector row - position 4 upper pin (1420,456)",2,1
+"WIPER / WASHER connector row - position 5 (1456,493)",2,1
+"WIPER / WASHER connector row - position 6 (1489,493)",2,1
+"WIPER / WASHER connector row - position 7 (1525,493)",2,1
+"WIPER / WASHER connector row - position 8 (1555,493)",2,1
+"WIPER / WASHER connector row - position 9, empty square (1587,493)",2,1
+spark plug terminal 1,2,1
+spark plug terminal 2,2,1
+spark plug terminal 3,2,1
+spark plug terminal 4,2,1
+spark plug terminal 5,2,1
+spark plug terminal 6,2,1
+spark plug terminal 7,2,1
+spark plug terminal 8,2,1
+"tap on the heavy RED run (1287,1631)",2,1
