@@ -1,0 +1,294 @@
+Wire ID,Color as printed,Stripe/tracer,From (component + terminal),To (component + terminal),Via (bundle / splice / connector),Page(s),Cross-page?,Confidence,Notes,Gauge (colour diagram),Trace
+A001,BLACK,,"DOOR AJAR SW (811,291)",S01 splice,splice dot / tee,1,No,Inferred,"battery cable; colour and gauge from the colour diagram (""2 B""); no label on the B/W sheet",2,p1:16
+A002,BLACK,,"BEAM SELECTOR SWITCH (1728,302)",S01 splice,splice dot / tee,1,No,Inferred,"battery cable; colour and gauge from the colour diagram (""2 B""); no label on the B/W sheet",2,p1:16
+A003,BLACK,,"BATTERY (811,875)",S01 splice,splice dot / tee,1,No,Inferred,"battery cable; colour and gauge from the colour diagram (""2 B""); no label on the B/W sheet",2,p1:16
+A004,BLACK,,"BEAM SELECTOR SWITCH (1801,305)","Page join J01 (page 1 right edge, y305)",,1,Yes (J01),Inferred,"battery cable; colour and gauge from the colour diagram (""2 B""); no label on the B/W sheet",2,p1:17
+A005,LT. BLUE,,"DOOR AJAR SW (634,319)",S02 splice,splice dot / tee,1,No,Certain,,,p1:18
+A006,LT. BLUE,,"Rear body connector, left half (931,428)",S02 splice,splice dot / tee,1,No,Certain,,,p1:18
+A007,LT. BLUE,,"DOOR AJAR SWITCH (634,3007)",S02 splice,splice dot / tee,1,No,Certain,,,p1:18
+A008,BLACK,,"DOOR AJAR SW (605,319)","INSTRUMENT PANEL CLUSTER (605,1390)",,1,No,Certain,,,p1:19
+A009,LT. GRN,,"BEAM SELECTOR SWITCH (1801,330)","Page join J10 (page 1 right edge, y620)",,1,Yes (J10),Certain,,,p1:20
+A010,BLACK,,"Page join J02 (page 1 right edge, y330)","TACH. GROUND (1064,1721)",,1,Yes (J02),Inferred,,,p1:21
+A011,WHITE,,"LIGHT SWITCH connector (1031,643)","BEAM SELECTOR SWITCH (1608,332)",,1,No,Certain,,,p1:22
+A012,BLACK,,"BEAM SELECTOR SWITCH (1631,342)","S03 splice (star at 1307,1652)",star splice,1,No,Inferred,"more than one colour label read on this wire: BLACK x4, BLK-WHT x1; DISAGREES with the colour diagram, which shows the BLK-WHT (16 B/W) ammeter wire separate from ground",,p1:23
+A013,BLACK,,"Page join J14 (page 1 right edge, y962)","S03 splice (star at 1307,1652)",star splice,1,Yes (J14),Inferred,"more than one colour label read on this wire: BLACK x4, BLK-WHT x1; DISAGREES with the colour diagram, which shows the BLK-WHT (16 B/W) ammeter wire separate from ground",,p1:23
+A014,BLACK,,"INSTRUMENT LIGHT SPDMTR. GROUND (1053,1038)","S03 splice (star at 1307,1652)",star splice,1,No,Inferred,"more than one colour label read on this wire: BLACK x4, BLK-WHT x1; DISAGREES with the colour diagram, which shows the BLK-WHT (16 B/W) ammeter wire separate from ground",,p1:23
+A015,BLACK,,"PARKING BRAKE WRNG. LIGHT (1128,1563)","S03 splice (star at 1307,1652)",star splice,1,No,Inferred,"more than one colour label read on this wire: BLACK x4, BLK-WHT x1; DISAGREES with the colour diagram, which shows the BLK-WHT (16 B/W) ammeter wire separate from ground",,p1:23
+A016,BLACK,,"PARKING BRAKE WRNG. LIGHT (1053,1643)","S03 splice (star at 1307,1652)",star splice,1,No,Inferred,"more than one colour label read on this wire: BLACK x4, BLK-WHT x1; DISAGREES with the colour diagram, which shows the BLK-WHT (16 B/W) ammeter wire separate from ground",,p1:23
+A017,BLACK,,"PARKING BRAKE WRNG. LIGHT (1055,1668)","S03 splice (star at 1307,1652)",star splice,1,No,Inferred,"more than one colour label read on this wire: BLACK x4, BLK-WHT x1; DISAGREES with the colour diagram, which shows the BLK-WHT (16 B/W) ammeter wire separate from ground",,p1:23
+A018,BLACK,,"GONSOLE LIGHT (1053,2538)","S03 splice (star at 1307,1652)",star splice,1,No,Inferred,"more than one colour label read on this wire: BLACK x4, BLK-WHT x1; DISAGREES with the colour diagram, which shows the BLK-WHT (16 B/W) ammeter wire separate from ground",,p1:23
+A019,BLACK,,"unnamed end (1281,2678)","S03 splice (star at 1307,1652)",star splice,1,No,Unclear,"more than one colour label read on this wire: BLACK x4, BLK-WHT x1; DISAGREES with the colour diagram, which shows the BLK-WHT (16 B/W) ammeter wire separate from ground",,p1:23
+A020,BLACK,,"ASH TRAY LIGHT (1053,2751)","S03 splice (star at 1307,1652)",star splice,1,No,Inferred,"more than one colour label read on this wire: BLACK x4, BLK-WHT x1; DISAGREES with the colour diagram, which shows the BLK-WHT (16 B/W) ammeter wire separate from ground",,p1:23
+A021,YELLOW,,"STOPLIGHT DIRECTION SIGNAL (213,611)","Rear body connector, left half (1000,412)",,1,No,Certain,,,p1:24
+A022,GRAY,,"BEAM SELECTOR SWITCH (1813,347)","S04 splice (star at 1218,1328)",star splice,1,No,Certain,,,p1:25
+A023,GRAY,,"INSTRUMENT LIGHT SPDMTR. GROUND (1053,987)","S04 splice (star at 1218,1328)",star splice,1,No,Certain,,,p1:25
+A024,GRAY,,"INSTRUMENT LIGHT SPDMTR. GROUND (1053,1064)","S04 splice (star at 1218,1328)",star splice,1,No,Certain,,,p1:25
+A025,GRAY,,"INSTRUMENT LIGHT (1053,1169)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A026,GRAY,,"HIGH BEAM IND (1053,1275)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A027,GRAY,,"HIGH BEAM IND (1053,1328)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A028,GRAY,,"Page join J19 (page 1 right edge, y1332)","S04 splice (star at 1218,1328)",star splice,1,Yes (J19),Certain,,,p1:25
+A029,GRAY,,"DIRECTION IND (1053,1380)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A030,GRAY,,"DIRECTION IND (1053,1536)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A031,GRAY,,"HEADLIGHT DOOR WARNING LIGHT (1053,2273)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A032,GRAY,,"WARNING LIGHT CONSOLE LIGHT (1053,2354)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A033,GRAY,,"HEATER LIGHT (1053,2565)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A034,GRAY,,"CIGAR LIGHTER (1053,2590)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A035,GRAY,,"PARKING BRAKE (1053,2854)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A036,GRAY,,"PARKING BRAKE (1053,2907)","S04 splice (star at 1218,1328)",star splice,1,No,Inferred,,,p1:25
+A037,BROWN,,"MARKER (159,348)","DOOR AJAR SW (424,348)",,1,No,Certain,,,p1:26
+A038,YELLOW,,"Rear body connector, right half (1156,353)","DIRECTION SIGNAL SWITCH CONNECTOR (1057,1906)",,1,No,Inferred,,,p1:27
+A039,WHT-DK GREEN,DK GREEN,"Page join J03 (page 1 right edge, y357)","HEADLIGHT DOOR WARNING LIGHT (1053,2172)",,1,Yes (J03),Inferred,,,p1:28
+A040,BLACK,,"MARKER (159,376)","S05 splice (star at 311,1711)",star splice,1,No,Certain,,,p1:29
+A041,BLACK,,"BACKUP LIGHT (159,976)","S05 splice (star at 311,1711)",star splice,1,No,Certain,,,p1:29
+A042,BLACK,,"GAS GAUGE (TANK UNIT) (167,1122)","S05 splice (star at 311,1711)",star splice,1,No,Certain,,,p1:29
+A043,BLACK,,"REAR COURTESY LIGHT (601,1483)","S05 splice (star at 311,1711)",star splice,1,No,Certain,,,p1:29
+A044,BLACK,,"LIGENSE LIGHT (181,1713)","S05 splice (star at 311,1711)",star splice,1,No,Inferred,,,p1:29
+A045,BLACK,,"REAR COURTESY LIGHT (612,1715)","S05 splice (star at 311,1711)",star splice,1,No,Certain,,,p1:29
+A046,BLACK,,"BACKUP (159,2345)","S05 splice (star at 311,1711)",star splice,1,No,Inferred,,,p1:29
+A047,BLACK,,"MARKER LIGHT (159,2948)","S05 splice (star at 311,1711)",star splice,1,No,Certain,,,p1:29
+A048,BLACK,,"DOOR AJAR SWITCH (601,2970)","S05 splice (star at 311,1711)",star splice,1,No,Certain,,,p1:29
+A049,DK GREEN,,"Rear body connector, left half (980,379)","STOPLIGHT (159,2767)",,1,No,Certain,,,p1:30
+A050,BLACK-WHITE,WHITE,"Page join J04 (page 1 right edge, y384)","TEMPERATURE (1053,2805)",,1,Yes (J04),Inferred,,,p1:31
+A051,DK GREEN,,"Rear body connector, right half (1181,381)","DIRECTION SIGNAL SWITCH CONNECTOR (1058,1931)",,1,No,Inferred,,,p1:32
+A052,TAN,,"Page join J11 (page 1 right edge, y644)","BEAM SELECTOR SWITCH (1763,393)",,1,Yes (J11),Certain,,,p1:33
+A053,LT BLUE,,"HEADLIGHT DOOR WARNING LIGHT (1053,2198)","BEAM SELECTOR SWITCH (1784,393)",,1,No,Inferred,,,p1:34
+A054,LT GREEN,,"Rear body connector, left half (930,402)",S06 splice,splice dot / tee,1,No,Certain,,,p1:35
+A055,LT GREEN,,"BACKUP LIGHT (159,793)",S06 splice,splice dot / tee,1,No,Certain,,,p1:35
+A056,LT GREEN,,"REAR COURTESY LIGHT (502,1800)",S06 splice,splice dot / tee,1,No,Inferred,,,p1:35
+A057,LT GREEN,,"Rear body connector, right half (1230,404)",S07 splice,splice dot / tee,1,No,Certain,,,p1:36
+A058,LT GREEN,,"unnamed end (1591,1197)",S07 splice,splice dot / tee,1,No,Unclear,,,p1:36
+A059,LT GREEN,,"Page join J34 (page 1 right edge, y2067)",S07 splice,splice dot / tee,1,Yes (J34),Certain,,,p1:36
+A060,DK GREEN,,"Page join J05 (page 1 right edge, y409)","ASH TRAY LIGHT (1053,2726)",,1,Yes (J05),Inferred,,,p1:37
+A061,TAN,,"GAS GAUGE (TANK UNIT) (168,1055)","Rear body connector, left half (1000,425)",,1,No,Inferred,,,p1:38
+A062,ORANGE,,"Rear body connector, left half (1028,425)",S08 splice,splice dot / tee,1,No,Inferred,"more than one colour label read on this wire: ORANGE x2, BLK-ORANGE x1; the colour diagram shows a 20 B/OR wire at the glove compartment lamp, so ORANGE and BLK-ORANGE are probably two wires meeting at that lamp",,p1:39
+A063,ORANGE,,"INSTRUMENT PANEL CLUSTER (555,1390)",S08 splice,splice dot / tee,1,No,Inferred,"more than one colour label read on this wire: ORANGE x2, BLK-ORANGE x1; the colour diagram shows a 20 B/OR wire at the glove compartment lamp, so ORANGE and BLK-ORANGE are probably two wires meeting at that lamp",,p1:39
+A064,ORANGE,,"REAR COURTESY LIGHT (522,1800)",S08 splice,splice dot / tee,1,No,Inferred,"more than one colour label read on this wire: ORANGE x2, BLK-ORANGE x1; the colour diagram shows a 20 B/OR wire at the glove compartment lamp, so ORANGE and BLK-ORANGE are probably two wires meeting at that lamp",,p1:39
+A065,ORANGE,,"Page join J22 (page 1 right edge, y1412)","Rear body connector, right half (1133,427)",,1,Yes (J22),Certain,,,p1:40
+A066,BLACK,,"STOPLIGHT DIRECTION SIGNAL (159,430)","BACKUP LIGHT (160,951)",,1,No,Inferred,"lead between two ground symbols; colour by function, no label",,p1:41
+A067,WHITE,,"Rear body connector, right half (1107,429)",S09 splice,splice dot / tee,1,No,Certain,,,p1:42
+A068,WHITE,,"LIGHT SWITCH connector (1010,693)",S09 splice,splice dot / tee,1,No,Certain,,,p1:42
+A069,WHITE,,"PARKING BRAKE (1053,3039)",S09 splice,splice dot / tee,1,No,Inferred,,,p1:42
+A070,LT BLUE,,"Rear body connector, right half (1228,433)",S10 splice,splice dot / tee,1,No,Certain,,,p1:43
+A071,LT BLUE,,"Rear body connector, right half (1182,458)",S10 splice,splice dot / tee,1,No,Certain,,,p1:43
+A072,LT BLUE,,"LIGHT SWITCH connector (1087,797)",S10 splice,splice dot / tee,1,No,Certain,,,p1:43
+A073,LT BLUE,,"HEADLIGHT DOOR WARNING LIGHT (1053,2223)",S10 splice,splice dot / tee,1,No,Inferred,,,p1:43
+A074,TAN,,"Page join J06 (page 1 right edge, y437)","PARKING BRAKE WRNG. LIGHT (1053,1592)",,1,Yes (J06),Inferred,"parking brake warning light feed; colour from the colour diagram (""20 T""); no label on the B/W sheet",20,p1:44
+A075,BROWN,,"Rear body connector, left half (977,455)","REAR COURTESY LIGHT (530,1390)",,1,No,Certain,,,p1:45
+A076,TAN,,"Page join J07 (page 1 right edge, y461)",S11 splice,splice dot / tee,1,Yes (J07),Certain,,,p1:47
+A077,TAN,,"OVERRIDE (2003,1021)",S11 splice,splice dot / tee,1,No,Inferred,,,p1:47
+A078,TAN,,"OVERRIDE (2001,1031)",S11 splice,splice dot / tee,1,No,Inferred,,,p1:47
+A079,TAN,,"PARKING BRAKE (1059,2962)",S11 splice,splice dot / tee,1,No,Inferred,,,p1:47
+A080,TAN,,"Rear body connector, right half (1156,483)","CONSOLE LIGHT (1053,2407)",,1,No,Inferred,,,p1:48
+A081,WHITE,,"LIGHT SWITCH (1057,535)","INSTRUMENT PANEL CLUSTER (579,1390)",,1,No,Inferred,,,p1:49
+A082,ORANGE,,"LIGHT SWITCH (1010,563)",S12 splice,splice dot / tee,1,No,Inferred,,,p1:50
+A083,ORANGE,,"ASH TRAY LIGHT (1084,2647)",S12 splice,splice dot / tee,1,No,Inferred,,,p1:50
+A084,ORANGE,,"Page join J42 (page 1 right edge, y2647)",S12 splice,splice dot / tee,1,Yes (J42),Certain,,,p1:50
+A085,ORANGE,,"PARKING BRAKE (1053,3013)",S12 splice,splice dot / tee,1,No,Inferred,,,p1:50
+A086,RED,,"Page join J08 (page 1 right edge, y567)",S13 splice,splice dot / tee,1,Yes (J08),Certain,,,p1:51
+A087,RED,,"LIGHT SWITCH connector (1047,671)",S13 splice,splice dot / tee,1,No,Certain,,,p1:51
+A088,RED,,"Page join J12 (page 1 right edge, y671)",S13 splice,splice dot / tee,1,Yes (J12),Certain,,,p1:51
+A089,RED,,"Page join J21 (page 1 right edge, y1385)",S13 splice,splice dot / tee,1,Yes (J21),Certain,,,p1:51
+A090,RED,,"HEADLIGHT DOOR WARNING LIGHT (1053,1986)",S13 splice,splice dot / tee,1,No,Inferred,,,p1:51
+A091,BROWN,,"Page join J09 (page 1 right edge, y596)","LIGHT SWITCH connector (1065,757)",,1,Yes (J09),Certain,,,p1:52
+A092,WHITE,,"FRONT DOOR SW. (1624,3041)","unnamed end (1391,617)",,1,No,Unclear,,,p1:53
+A093,BROWN,,"TAIL LIGHT (213,666)","STOPLIGHT DIRECTION SIGNAL (395,666)",,1,No,Inferred,"tail lamp feed; colour from the colour diagram (""18 BRN"") by function, not matched line for line",18,p1:54
+A094,LT. BLUE,,"LIGHT SWITCH connector (1124,695)","BEAM SELECTOR SWITCH (1763,695)",,1,No,Inferred,,,p1:55
+A095,BROWN,,"STOPLIGHT DIRECTION SIGNAL (392,708)","REAR COURTESY LIGHT (392,1467)",,1,No,Inferred,"tail lamp feed run; colour from the colour diagram (""18 BRN"") by function, not matched line for line",18,p1:56
+A096,DK GREEN,,"LIGHT SWITCH connector (1044,733)","Page join J24 (page 1 right edge, y1515)",,1,Yes (J24),Certain,,,p1:57
+A097,ORANGE,,"WINDSHIELD (1206,772)","Page join J23 (page 1 right edge, y1463)",,1,Yes (J23),Inferred,,,p1:58
+A098,DK. BLUE,,"Page join J13 (page 1 right edge, y803)","LIGHT SWITCH connector (1014,880)",,1,Yes (J13),Certain,,,p1:59
+A099,BLACK,,"WINDSHIELD (1013,906)","OVERRIDE (2080,1014)",,1,No,Inferred,,,p1:60
+A100,LT BLUE,,"WINDSHIELD (1013,931)","Page join J16 (page 1 right edge, y1066)",,1,Yes (J16),Certain,,,p1:61
+A101,LT. BLUE,,"WINDSHIELD (1031,958)","Page join J17 (page 1 right edge, y1145)",,1,Yes (J17),Certain,,,p1:62
+A102,BLACK,,"Page join J15 (page 1 right edge, y1016)","Page join J15 (page 1 right edge, y1016)",,1,Yes (J15),Inferred,colour taken from the label at the page edge,,p1:63
+A103,LT BLUE,,"INSTRUMENT LIGHT (1053,1119)","TACH. GROUND (1066,1748)",,1,No,Inferred,,,p1:64
+A104,LT GREEN,,"unnamed end (2067,1202)","Page join J18 (page 1 right edge, y1202)",,1,Yes (J18),Unclear,colour taken from the label at the page edge,,p1:66
+A105,BROWN,,"Page join J20 (page 1 right edge, y1360)","DIRECTION SIGNAL SWITCH CONNECTOR (1059,1852)",,1,Yes (J20),Inferred,,,p1:68
+A106,DK. BLUE,,"DIRECTION IND (1053,1433)","DIRECTION SIGNAL SWITCH CONNECTOR (1053,1801)",,1,No,Inferred,,,p1:69
+A107,BROWN,,"LIGENSE LIGHT (159,1475)","REAR COURTESY LIGHT (520,1475)",,1,No,Inferred,"license lamp feed; colour from the colour diagram (""18 BRN"") by function",18,p1:70
+A108,GRAY,,"DIRECTION IND (1053,1483)","DIRECTION IND (1209,1483)",,1,No,Inferred,,,p1:71
+A109,BROWN,,"TAIL LIGHT (159,2713)","REAR COURTESY LIGHT (388,1490)",,1,No,Inferred,,,p1:72
+A110,PINK,,"PARKING BRAKE WRNG. LIGHT (1053,1616)",S14 splice,splice dot / tee,1,No,Inferred,,,p1:73
+A111,PINK,,"HEADLIGHT DOOR WARNING LIGHT (1053,2253)",S14 splice,splice dot / tee,1,No,Inferred,,,p1:73
+A112,PINK,,"Page join J36 (page 1 right edge, y2253)",S14 splice,splice dot / tee,1,Yes (J36),Certain,,,p1:73
+A113,PINK,,"GONSOLE LIGHT (1053,2431)",S14 splice,splice dot / tee,1,No,Inferred,,,p1:73
+A114,YELLOW,,"Page join J25 (page 1 right edge, y1649)","GONSOLE LIGHT (1053,2515)",,1,Yes (J25),Inferred,,,p1:74
+A115,PINK-DK BLUE-BLACK,DK BLUE / BLACK,"TACH. GROUND (1062,1698)","Page join J26 (page 1 right edge, y1698)",,1,Yes (J26),Inferred,colour taken from the label at the page edge,,p1:75
+A116,BLACK,,"REAR COURTESY LIGHT (593,1741)","DIRECTION SIGNAL SWITCH CONNECTOR (548,1800)",,1,No,Inferred,,,p1:76
+A117,BLACK,,"DIRECTION SIGNAL SWITCH CONNECTOR (1053,1774)","Page join J27 (page 1 right edge, y1774)",,1,Yes (J27),Inferred,,,p1:77
+A118,DK BLUE,,"DIRECTION SIGNAL SWITCH CONNECTOR (1056,1826)","Page join J28 (page 1 right edge, y1826)",,1,Yes (J28),Inferred,,,p1:78
+A119,PURPLE,,"DIRECTION SIGNAL SWITCH CONNECTOR (1057,1880)","SESE (1633,1880)",,1,No,Inferred,,,p1:79
+A120,PINK,,"SESE (1661,1884)","Page join J29 (page 1 right edge, y1884)",,1,Yes (J29),Inferred,,,p1:80
+A121,LT GREEN,,"BACKUP (159,2530)","GLOVE BOX LIGHT (498,1903)",,1,No,Certain,,,p1:81
+A122,WHITE,,"DIRECTION SIGNAL SWITCH CONNECTOR (1059,1960)","Page join J30 (page 1 right edge, y1960)",,1,Yes (J30),Inferred,,,p1:83
+A123,BROWN,,"HEATER SWITCH (1820,1990)","Page join J31 (page 1 right edge, y1990)",,1,Yes (J31),Inferred,,,p1:84
+A124,BROWN,,"HEATER SWITCH (1810,1994)",S15 splice,splice dot / tee,1,No,Inferred,,,p1:85
+A125,BROWN,,"HEADLIGHT DOOR WARNING LIGHT (1084,2013)",S15 splice,splice dot / tee,1,No,Inferred,,,p1:85
+A126,BROWN,,"Page join J32 (page 1 right edge, y2013)",S15 splice,splice dot / tee,1,Yes (J32),Certain,,,p1:85
+A127,BROWN,,"SESE (1174,2121)",S15 splice,splice dot / tee,1,No,Inferred,,,p1:85
+A128,PINK,,"SESE (1146,2039)","Page join J33 (page 1 right edge, y2039)",,1,Yes (J33),Inferred,colour taken from the label on the other page at J33,,p1:86
+A129,PURPLE,,"SESE (1147,2095)","Page join J35 (page 1 right edge, y2095)",,1,Yes (J35),Inferred,,,p1:87
+A130,PINK,,"SESE (1425,2275)","TEMPERATURE (1053,2779)",,1,No,Inferred,,,p1:88
+A131,ORANGE,,"WARNING LIGHT CONSOLE LIGHT (1053,2327)","unnamed end (1551,2637)",,1,No,Unclear,,,p1:89
+A132,BROWN,,"HEATER SWITCH (1648,2329)","Page join J37 (page 1 right edge, y2329)",,1,Yes (J37),Certain,,,p1:90
+A133,LT BLUE,,"HEATER SWITCH (1766,2360)","Page join J38 (page 1 right edge, y2360)",,1,Yes (J38),Certain,,,p1:91
+A134,BLACK,,"BACKUP (159,2373)","STOPLIGHT (159,2896)",,1,No,Certain,,,p1:92
+A135,(none),,"HEATER SWITCH (1766,2383)","unnamed end (1846,2572)",,1,No,Unclear,no colour label read on this wire,,p1:93
+A136,YELLOW,,"HEATER SWITCH (1766,2411)","Page join J39 (page 1 right edge, y2411)",,1,Yes (J39),Inferred,,,p1:95
+A137,ORANGE,,"HEATER SWITCH (1766,2433)","Page join J40 (page 1 right edge, y2433)",,1,Yes (J40),Inferred,"heater switch to heater resistor; colour from the colour diagram (""14 OR"" output); no label on the B/W sheet",14,p1:96
+A138,GRAY,,"GONSOLE LIGHT (1053,2458)","GONSOLE LIGHT (1178,2458)",,1,No,Inferred,,,p1:97
+A139,ORANGE,,"HEATER SWITCH (1766,2465)","Page join J41 (page 1 right edge, y2465)",,1,Yes (J41),Inferred,,,p1:98
+A140,BLACK,,"CIGAR LIGHTER (1053,2617)","unnamed end (1253,2674)",,1,No,Unclear,,,p1:99
+A141,GRAY,,"ASH TRAY LIGHT (1053,2671)","ASH TRAY LIGHT (1179,2671)",,1,No,Inferred,,,p1:100
+A142,BLACK,,"PARKING BRAKE (1053,2833)","Page join J43 (page 1 right edge, y2833)",,1,Yes (J43),Inferred,,,p1:102
+A143,(none),,"MARKER LIGHT (159,2978)","DOOR AJAR SWITCH (419,2978)",,1,No,Unclear,no colour label read on this wire,,p1:103
+B001,BLACK,,"Page join J01 (page 2 left edge, y300)","unnamed end (1099,300)",,2,Yes (J01),Inferred,"battery cable; colour and gauge from the colour diagram (""2 B""); no label on the B/W sheet",2,p2:16
+B002,BROWN,,"MARKER LT (1971,321)",S16 splice,splice dot / tee,2,No,Certain,,,p2:17
+B003,BROWN,,"PARKING LIGHT (1966,461)",S16 splice,splice dot / tee,2,No,Certain,,,p2:17
+B004,BROWN,,"unnamed end (876,589)",S16 splice,splice dot / tee,2,No,Unclear,,,p2:17
+B005,BROWN,,"PARKING LIGHT (1968,2832)",S16 splice,splice dot / tee,2,No,Certain,,,p2:17
+B006,WHT-DK GREEN,DK GREEN,"Bulkhead block, upper right (773,492)",S17 splice,splice dot / tee,2,No,Certain,,,p2:18
+B007,WHT-DK GREEN,DK GREEN,"HEADLIGHT DOOR WRNG SWITCH (2005,1137)",S17 splice,splice dot / tee,2,No,Certain,,,p2:18
+B008,WHT-DK GREEN,DK GREEN,"HEADLIGHT DOOR WRNG SWITCH (2005,2178)",S17 splice,splice dot / tee,2,No,Certain,,,p2:18
+B009,BLACK,,"Page join J02 (page 2 left edge, y327)","Bulkhead block, upper left (682,512)",,2,Yes (J02),Certain,,,p2:19
+B010,BLACK,,"MARKER LT (1971,351)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B011,BLACK,,"PARKING LIGHT (1940,492)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B012,BLACK,,"LOW BEAM (1988,697)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B013,BLACK,,"HEADLIGHT DOOR WRNG SWITCH (2005,1108)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B014,BLACK,,"HORN (2001,1361)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B015,BLACK,,"LIMIT SWITCH (1647,1386)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B016,BLACK,,"HORN (2005,1513)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B017,BLACK,,"HORN (2005,1542)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B018,BLACK,,"ALTERNATOR INTEGRAL REGULATOR (1310,1565)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B019,BLACK,,"HORN (2005,1726)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B020,BLACK,,"HEADLIGHT DOOR WRNG SWITCH (2005,2149)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B021,BLACK,,"HIGH BEAM (2005,2505)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B022,BLACK,,"PARKING LIGHT (1968,2804)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B023,BLACK,,"MARKER LIGHT (1955,3004)","S18 splice (star at 1887,1528)",star splice,2,No,Inferred,"more than one colour label read on this wire: BLACK x9, DK GREEN x1",,p2:20
+B024,WHT-DK GREEN,DK GREEN,"Page join J03 (page 2 left edge, y353)","Bulkhead block, upper left (690,496)",,2,Yes (J03),Certain,,,p2:21
+B025,BLACK,,"Bulkhead block, upper right (745,515)",S19 splice,splice dot / tee,2,No,Certain,,,p2:22
+B026,BLACK,,"unnamed end (1533,703)",S19 splice,splice dot / tee,2,No,Unclear,,,p2:22
+B027,BLACK,,"unnamed end (1533,773)",S19 splice,splice dot / tee,2,No,Unclear,,,p2:22
+B028,BLACK-WHITE,WHITE,"Page join J04 (page 2 left edge, y381)","Bulkhead block, upper left (639,494)",,2,Yes (J04),Certain,,,p2:23
+B029,LT. GREEN,,"HIGH BEAM (2005,790)","LOW BEAM (2005,2600)",,2,No,Certain,,,p2:24
+B030,BLK-DK. BL-WHT / ORANGE,DK. BL / WHT,"Bulkhead block, upper right (827,495)",S20 splice,splice dot / tee,2,No,Inferred,"colour changes along one conductor as printed; the colour diagram shows fusible links (10 R, 10 R, 20 OR, 16 B) at the horn relay, which fits",,p2:25
+B031,BLK-DK. BL-WHT / ORANGE,DK. BL / WHT,"unnamed end (1552,931)",S20 splice,splice dot / tee,2,No,Inferred,"colour changes along one conductor as printed; the colour diagram shows fusible links (10 R, 10 R, 20 OR, 16 B) at the horn relay, which fits",,p2:25
+B032,BLK-DK. BL-WHT / ORANGE,DK. BL / WHT,"unnamed end (1379,941)",S20 splice,splice dot / tee,2,No,Inferred,"colour changes along one conductor as printed; the colour diagram shows fusible links (10 R, 10 R, 20 OR, 16 B) at the horn relay, which fits",,p2:25
+B033,DK. GREEN,,"Page join J05 (page 2 left edge, y407)","Bulkhead block, upper left (611,515)",,2,Yes (J05),Certain,,,p2:26
+B034,TAN,,"Page join J06 (page 2 left edge, y434)","Bulkhead block, upper left (584,495)",,2,Yes (J06),Inferred,"continuation of J06; colour from the colour diagram (""20 T"")",20,p2:27
+B035,TAN,,"Bulkhead block, upper right (874,456)","unnamed end (1530,456)",,2,No,Unclear,,,p2:28
+B036,TAN,,"Page join J07 (page 2 left edge, y457)","Bulkhead block, upper left (575,457)",,2,Yes (J07),Certain,,,p2:29
+B037,LT. BLUE,,"Bulkhead block, upper left (548,484)","Page join J27 (page 2 left edge, y1773)",,2,Yes (J27),Certain,,,p2:30
+B038,LT. BLUE,,"Bulkhead block, upper right (920,485)","DIRECTION (1958,524)",,2,No,Certain,,,p2:31
+B039,DK BLUE,,"Bulkhead block, upper left (552,513)",S21 splice,splice dot / tee,2,No,Certain,,,p2:32
+B040,DK BLUE,,"unnamed end (317,1198)",S21 splice,splice dot / tee,2,No,Unclear,,,p2:32
+B041,DK BLUE,,"Page join J28 (page 2 left edge, y1826)",S21 splice,splice dot / tee,2,Yes (J28),Certain,,,p2:32
+B042,DK BLUE,,"Bulkhead block, upper right (920,513)","DIRECTION (1951,2772)",,2,No,Certain,,,p2:33
+B043,PINK-DK. BL-BLK,DK. BL / BLK,"Bulkhead block, upper right (852,521)",S22 splice,splice dot / tee,2,No,Certain,,,p2:34
+B044,PINK-DK. BL-BLK,DK. BL / BLK,"Bulkhead block, upper right (823,530)",S22 splice,splice dot / tee,2,No,Certain,,,p2:34
+B045,PINK-DK. BL-BLK,DK. BL / BLK,"unnamed end (1618,848)",S22 splice,splice dot / tee,2,No,Unclear,,,p2:34
+B046,LT. GRN,,"Page join J10 (page 2 left edge, y618)","Bulkhead block, upper left (611,527)",,2,Yes (J10),Certain,,,p2:35
+B047,PINK-DK BLUE-BLK,DK BLUE / BLK,"Page join J26 (page 2 left edge, y1697)","Bulkhead block, upper left (638,531)",,2,Yes (J26),Certain,,,p2:36
+B048,BROWN,,"Page join J09 (page 2 left edge, y594)","Bulkhead block, upper left (585,532)",,2,Yes (J09),Certain,,,p2:37
+B049,BROWN,,"Bulkhead block, upper left (554,538)","Page join J32 (page 2 left edge, y2012)",,2,Yes (J32),Certain,,,p2:38
+B050,BRN-WHT,WHT,"Bulkhead block, upper right (920,539)","TEMP GAUGE (1418,1658)",,2,No,Certain,,,p2:39
+B051,RED,,"Page join J08 (page 2 left edge, y565)","Bulkhead block, upper left (555,565)",,2,Yes (J08),Certain,,,p2:41
+B052,RED / BLACK,,"Bulkhead block, upper right (917,566)",S23 splice,splice dot / tee,2,No,Inferred,"colour changes along one conductor as printed; the colour diagram shows fusible links (10 R, 10 R, 20 OR, 16 B) at the horn relay, which fits",,p2:42
+B053,RED / BLACK,,"unnamed end (1398,902)",S23 splice,splice dot / tee,2,No,Inferred,"colour changes along one conductor as printed; the colour diagram shows fusible links (10 R, 10 R, 20 OR, 16 B) at the horn relay, which fits",,p2:42
+B054,RED / BLACK,,"unnamed end (1551,902)",S23 splice,splice dot / tee,2,No,Inferred,"colour changes along one conductor as printed; the colour diagram shows fusible links (10 R, 10 R, 20 OR, 16 B) at the horn relay, which fits",,p2:42
+B055,BROWN,,"MARKER LIGHT (1956,3036)","LOW BEAM (1732,607)",,2,No,Inferred,,,p2:43
+B056,WHT-RED-BLK,RED / BLK,"unnamed end (850,618)","COIL (1251,2579)",,2,No,Unclear,"more than one colour label read on this wire: WHT-RED-BLK x1, WHT x1",,p2:44
+B057,TAN,,"Page join J11 (page 2 left edge, y642)","unnamed end (695,642)",,2,Yes (J11),Unclear,,,p2:45
+B058,RED-WHT,WHT,"Page join J12 (page 2 left edge, y670)","Bulkhead block, lower left (556,748)",,2,Yes (J12),Certain,,,p2:46
+B059,TAN,,"WIPER RELAY (817,671)","LOW BEAM (1986,745)",,2,No,Inferred,,,p2:47
+B060,PINK,,"Bulkhead block, lower left (642,697)",S24 splice,splice dot / tee,2,No,Certain,,,p2:48
+B061,PINK,,"FUSE BLOCK (612,1824)",S24 splice,splice dot / tee,2,No,Certain,,,p2:48
+B062,PINK,,"Page join J33 (page 2 left edge, y2039)",S24 splice,splice dot / tee,2,Yes (J33),Certain,,,p2:48
+B063,DK GREEN,,"TEMP GAUGE (1214,1749)","Bulkhead block, lower right (824,781)",,2,No,Certain,,,p2:49
+B064,(none),,"unnamed end (1627,705)","unnamed end (1627,862)",,2,No,Unclear,no colour label read on this wire,,p2:50
+B065,BLACK,,"LOW BEAM (2005,721)","HIGH BEAM (2001,1016)",,2,No,Certain,,,p2:51
+B066,ORANGE,,"Page join J41 (page 2 left edge, y2462)","Bulkhead block, lower left (586,784)",,2,Yes (J41),Certain,,,p2:52
+B067,ORANGE,,"BLOWER MOTOR (797,2607)","Bulkhead block, lower right (878,782)",,2,No,Certain,,,p2:53
+B068,DK GREEN,,"unnamed end (1472,739)",S25 splice,splice dot / tee,2,No,Unclear,,,p2:55
+B069,DK GREEN,,"unnamed end (1619,739)",S25 splice,splice dot / tee,2,No,Unclear,,,p2:55
+B070,DK GREEN,,"HORN (2005,1333)",S25 splice,splice dot / tee,2,No,Certain,,,p2:55
+B071,RED-WHT,WHT,"Bulkhead block, lower right (922,748)","LIMIT SWITCH (1404,1224)",,2,No,Inferred,,,p2:56
+B072,TAN,,"HIGH BEAM (1971,768)","HIGH BEAM (1994,2544)",,2,No,Certain,,,p2:58
+B073,LT. BLUE,,"Bulkhead block, lower left (556,772)","WINDSHIELD IPER SOLENOID (750,1168)",,2,No,Certain,,,p2:59
+B074,LT. BLUE,,"Bulkhead block, lower right (921,774)","WINDSHIELD WIPER MOTOR connector (1389,1116)",,2,No,Certain,,,p2:60
+B075,BLACK / RED,,"Bulkhead block, lower right (782,800)","STARTER SOLE NOID (1173,2821)",,2,No,Inferred,"colour changes along one conductor as printed; the colour diagram shows fusible links (10 R, 10 R, 20 OR, 16 B) at the horn relay, which fits",,p2:61
+B076,BLACK,,"Bulkhead block, lower left (683,801)",S26 splice,splice dot / tee,2,No,Certain,,,p2:62
+B077,BLACK,,"Bulkhead block, lower left (516,854)",S26 splice,splice dot / tee,2,No,Certain,,,p2:62
+B078,BLACK,,"Page join J43 (page 2 left edge, y2833)",S26 splice,splice dot / tee,2,Yes (J43),Certain,,,p2:62
+B079,DK BLUE,,"Page join J13 (page 2 left edge, y801)","Bulkhead block, lower left (556,801)",,2,Yes (J13),Certain,,,p2:63
+B080,DK. BLUE,,"Bulkhead block, lower right (922,802)","WINDSHIELD WIPER MOTOR connector (1389,1169)",,2,No,Certain,,,p2:64
+B081,YELLOW,,"Bulkhead block, lower right (878,819)",S27 splice,splice dot / tee,2,No,Certain,,,p2:66
+B082,YELLOW,,"WINDSHIELD WIPER MOTOR connector (1389,1090)",S27 splice,splice dot / tee,2,No,Certain,,,p2:66
+B083,YELLOW,,"WINDSHIELD WIPER MOTOR connector (1388,1143)",S27 splice,splice dot / tee,2,No,Certain,,,p2:66
+B084,PURPLE,,"STARTER SOLE NOID (1270,2888)","Bulkhead block, lower right (774,822)",,2,No,Inferred,,,p2:67
+B085,PURPLE,,"Bulkhead block, lower left (692,824)",S28 splice,splice dot / tee,2,No,Certain,,,p2:68
+B086,PURPLE,,"CLUTCH PEDAL SWITCH (592,2120)",S28 splice,splice dot / tee,2,No,Inferred,,,p2:68
+B087,PURPLE,,"CLUTCH PEDAL SWITCH (679,2222)",S28 splice,splice dot / tee,2,No,Certain,,,p2:68
+B088,LT. GRN,,"Bulkhead block, lower right (921,828)","WINDSHIELD WIPER MOTOR connector (1389,1064)",,2,No,Certain,,,p2:69
+B089,LT GRN,,"Bulkhead block, lower left (556,829)","WIPER RELAY (670,1037)",,2,No,Certain,,,p2:70
+B090,YELLOW,,"Bulkhead block, lower left (589,856)","FUSE BLOCK (612,1670)",,2,No,Certain,,,p2:71
+B091,BLK-WHT,WHT,"Page join J14 (page 2 left edge, y960)","WIPER RELAY (643,960)",,2,Yes (J14),Inferred,,,p2:73
+B092,RED,,"WIPER RELAY (949,961)","unnamed end (1557,961)",,2,No,Unclear,,,p2:74
+B093,LT BLUE,,"Page join J16 (page 2 left edge, y1064)","WIPER RELAY (692,984)",,2,Yes (J16),Certain,,,p2:75
+B094,BLACK,,"Page join J15 (page 2 left edge, y1012)","WIPER RELAY (647,1012)",,2,Yes (J15),Inferred,,,p2:76
+B095,BLACK,,"WINDSHIELD WIPER MOTOR connector (1388,1039)","BLOWER MOTOR (763,2657)",,2,No,Certain,,,p2:77
+B096,RED,,"LIMIT SWITCH (1571,1042)","ALTERNATOR INTEGRAL REGULATOR (1364,1593)",,2,No,Inferred,,,p2:78
+B097,YELLOW,,"WIPER RELAY (747,1051)",S29 splice,splice dot / tee,2,No,Certain,,,p2:79
+B098,YELLOW,,"WINDSHIELD IPER SOLENOID (747,1126)",S29 splice,splice dot / tee,2,No,Certain,,,p2:79
+B099,YELLOW,,"FUSE BLOCK (612,1696)",S29 splice,splice dot / tee,2,No,Certain,,,p2:79
+B100,LT BLUE,,"Page join J17 (page 2 left edge, y1143)","WINDSHIELD IPER SOLENOID (756,1143)",,2,Yes (J17),Certain,,,p2:80
+B101,(none),,"LIMIT SWITCH (1387,1253)","LIMIT SWITCH (1474,1192)",,2,No,Unclear,no colour label read on this wire,,p2:81
+B102,LT GREEN,,"Page join J18 (page 2 left edge, y1197)","unnamed end (144,1197)",,2,Yes (J18),Unclear,colour taken from the label at the page edge,,p2:82
+B103,PINK,,"FUSE BLOCK (595,1223)","FUSE BLOCK (690,1223)",,2,No,Certain,,,p2:83
+B104,GRAY,,"FUSE BLOCK (612,1271)","Page join J19 (page 2 left edge, y1330)",,2,Yes (J19),Certain,,,p2:85
+B105,(none),,"FUSE BLOCK (880,1302)","FUSE BLOCK (880,1464)",,2,No,Unclear,no colour label read on this wire,,p2:87
+B106,BROWN,,"Page join J20 (page 2 left edge, y1357)","FUSE BLOCK (612,1357)",,2,Yes (J20),Certain,,,p2:89
+B107,RED,,"Page join J21 (page 2 left edge, y1382)","FUSE BLOCK (612,1382)",,2,Yes (J21),Certain,,,p2:90
+B108,ORANGE,,"Page join J22 (page 2 left edge, y1410)","FUSE BLOCK (612,1410)",,2,Yes (J22),Certain,,,p2:91
+B109,ORANGE,,"FUSE BLOCK (612,1434)","Page join J42 (page 2 left edge, y2647)",,2,Yes (J42),Certain,,,p2:92
+B110,ORANGE,,"Page join J23 (page 2 left edge, y1460)","FUSE BLOCK (612,1460)",,2,Yes (J23),Certain,,,p2:93
+B111,(none),,"FUSE BLOCK (612,1485)","BACKUP LIGHT WITCH (705,1929)",,2,No,Unclear,no colour label read on this wire,,p2:94
+B112,DK GREEN,,"Page join J24 (page 2 left edge, y1512)",S30 splice,splice dot / tee,2,Yes (J24),Certain,,,p2:95
+B113,DK GREEN,,"FUSE BLOCK (612,1512)",S30 splice,splice dot / tee,2,No,Certain,,,p2:95
+B114,DK GREEN,,"FUSE BLOCK (597,1546)",S30 splice,splice dot / tee,2,No,Certain,,,p2:95
+B115,PINK,,"FUSE BLOCK (612,1563)",S31 splice,splice dot / tee,2,No,Certain,,,p2:96
+B116,PINK,,"BACKUP LIGHT WITCH (732,2038)",S31 splice,splice dot / tee,2,No,Certain,,,p2:96
+B117,PINK,,"Page join J36 (page 2 left edge, y2252)",S31 splice,splice dot / tee,2,Yes (J36),Certain,,,p2:96
+B118,YELLOW,,"Page join J25 (page 2 left edge, y1645)","FUSE BLOCK (612,1645)",,2,Yes (J25),Certain,,,p2:99
+B119,BROWN,,"FUSE BLOCK (612,1720)","Page join J37 (page 2 left edge, y2327)",,2,Yes (J37),Certain,,,p2:100
+B120,BROWN,,"FUSE BLOCK (612,1800)","Page join J31 (page 2 left edge, y1987)",,2,Yes (J31),Certain,,,p2:101
+B121,(none),,"CONDENSER (1195,2095)","TEMP GAUGE (1483,1803)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:102
+B122,(none),,"TEMP GAUGE (1285,1804)","CONDENSER (1285,2010)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:103
+B123,(none),,"CONDENSER (1322,2096)","BREAKER (1589,1808)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:104
+B124,PINK,,"Page join J29 (page 2 left edge, y1882)","FUSE BLOCK (624,1831)",,2,Yes (J29),Certain,,,p2:105
+B125,(none),,"TEMP GAUGE (1381,1835)","CONDENSER (1224,2016)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:106
+B126,WHITE,,"Page join J30 (page 2 left edge, y1960)","BACKUP LIGHT WITCH (704,1960)",,2,Yes (J30),Certain,,,p2:108
+B127,(none),,"CONDENSER (1199,2041)","CONDENSER (1376,2353)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:110
+B128,(none),,"CONDENSER (1319,2042)","CONDENSER (1588,2355)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:111
+B129,(none),,"BREAKER (1617,2046)",S32 splice,splice dot / tee,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:112
+B130,(none),,"CONDENSER (1564,2125)",S32 splice,splice dot / tee,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:112
+B131,(none),,"CONDENSER (1587,2162)",S32 splice,splice dot / tee,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:112
+B132,LT GREEN,,"Page join J34 (page 2 left edge, y2066)","BACKUP LIGHT WITCH (724,2066)",,2,Yes (J34),Certain,,,p2:114
+B133,PURPLE,,"Page join J35 (page 2 left edge, y2094)",S33 splice,splice dot / tee,2,Yes (J35),Certain,,,p2:115
+B134,PURPLE,,"BACKUP LIGHT WITCH (595,2094)",S33 splice,splice dot / tee,2,No,Inferred,,,p2:115
+B135,PURPLE,,"CLUTCH PEDAL SWITCH (677,2247)",S33 splice,splice dot / tee,2,No,Certain,,,p2:115
+B136,(none),,"CONDENSER (1210,2112)","COIL (1210,2478)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:117
+B137,(none),,"CONDENSER (1257,2341)","CONDENSER (1305,2130)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:119
+B138,(none),,"CONDENSER (1239,2141)","CONDENSER (1482,2352)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:120
+B139,(none),,"COIL (1271,2407)","CONDENSER (1539,2180)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:121
+B140,(none),,"HIGH BEAM (2005,2284)","HIGH BEAM (1996,2476)",,2,No,Unclear,no colour label read on this wire,,p2:122
+B141,ORANGE,,"HEATER RESISTOR (699,2327)","Page join J40 (page 2 left edge, y2431)",,2,Yes (J40),Inferred,"heater resistor third wire; colour from the colour diagram (""14 OR"")",14,p2:123
+B142,(none),,"HIGH BEAM (2005,2356)","LOW BEAM (2005,2576)",,2,No,Unclear,no colour label read on this wire,,p2:124
+B143,LT BLUE,,"Page join J38 (page 2 left edge, y2358)","HEATER RESISTOR (674,2358)",,2,Yes (J38),Certain,,,p2:125
+B144,YELLOW,,"Page join J39 (page 2 left edge, y2409)","HEATER RESISTOR (691,2369)",,2,Yes (J39),Certain,,,p2:126
+B145,(none),,"COIL (1157,2418)","STARTER SOLE NOID (1232,2861)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:127
+B146,(none),,"COIL (1250,2520)","COIL (1178,2552)",,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:129
+B147,(none),,"BLOWER MOTOR (778,2683)","STARTER (1519,2683)",,2,No,Unclear,no colour label read on this wire,,p2:130
+B148,(none),,"STARTER (1585,2819)",S34 splice,splice dot / tee,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:132
+B149,(none),,"STARTER (1488,2871)",S34 splice,splice dot / tee,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:132
+B150,(none),,"STARTER (1516,2895)",S34 splice,splice dot / tee,2,No,Inferred,ignition lead or wiring inside the distributor / coil / starter drawing; no colour label on either diagram,,p2:132
