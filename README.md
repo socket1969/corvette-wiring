@@ -12,7 +12,7 @@ Color redraws of Chevrolet Corvette main wiring diagrams, one folder per model y
 |---|---|
 | `README.md` | What is in the folder and how far to trust it |
 | `YYYY-wiring-diagram-color.pdf` / `.svg` | Full color sheet |
-| `index.html` | Interactive tracer (open in a browser) |
+| `YYYY-Interactive tracer-wiring-diagram.html` | Interactive tracer (open in a browser) |
 | `circuits/` | One PDF per circuit |
 | `data/` | Netlist and inventory CSVs |
 | `docs/` | Review notes and verification report |
