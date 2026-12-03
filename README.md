@@ -18,3 +18,5 @@ Color redraws of Chevrolet Corvette main wiring diagrams, one folder per model y
 | `docs/` | Review notes and verification report |
 
 To add a year, create a new folder named for the year with the same layout and add a row to the table above.
+
+![Sample of the 1968 Corvette color wiring diagram](Sample%20Img.png)
