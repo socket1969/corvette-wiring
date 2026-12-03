@@ -4,7 +4,7 @@ Built from a two-page black-and-white reproduction (sheet 6914). A separate four
 
 | File | What it is |
 |---|---|
-| `1969-wiring-diagram-color.pdf` / `.svg` | Full color sheet. Wires are redrawn in color; the black artwork is the original sheet traced to vector outlines. |
+| `1969-wiring-diagram-color.pdf` / `.svg` | Full color sheet, redrawn: wires in color, typed labels, simplified component symbols. Text is searchable. |
 | `1969-Interactive tracer-wiring-diagram.html` | Download and open in a browser. Click a wire to light up its trace. |
 | `circuits/` | 18 PDFs, one circuit per file. |
 | `data/1969-netlist.csv` | 293 rows: color, both ends, confidence, notes. |
@@ -16,7 +16,7 @@ Built from a two-page black-and-white reproduction (sheet 6914). A separate four
 - This list is rougher than the 1968 one: 129 rows Certain, 137 Inferred, 27 Unclear.
 - Wire ends are named by the nearest printed component name, not terminal by terminal.
 - Traces stop at connector blocks, the fuse block and components. Bulkhead cavity pairing is not worked out.
-- Printed text on the sheet is outline artwork, so only the small repeat color labels and component names are searchable.
+- Component symbols are simplified outlines (boxes, circles, lamp symbols), not the original artwork. Ground symbols and internal component wiring are not drawn.
 - 23 wires have no color (14 are spark plug leads or internal wiring).
 - The grouping into 18 circuits is a proposal.
 - Pages 3-6 of the source (other circuits) are not included yet.
